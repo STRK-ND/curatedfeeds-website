@@ -169,6 +169,10 @@ export default function AboutPage() {
               <a href="https://curatedfeeds.web.app" target="_blank" rel="noopener noreferrer">
                 curatedfeeds.web.app
               </a>
+              {' · '}
+              <a href="https://curatedfeeds.vercel.app" target="_blank" rel="noopener noreferrer">
+                curatedfeeds.vercel.app
+              </a>
             </div>
           </div>
           <p>Response time: Typically within 48 hours. Priority given to bug reports and constructive feature suggestions.</p>

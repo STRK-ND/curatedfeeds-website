@@ -50,8 +50,8 @@ export default function BlogPage() {
       <section className="blog-hero">
         <h1>Blog</h1>
         <p>
-          Practical guides on RSS readers, attention hygiene, content curation, and intentional
-          reading, from the team behind Curated Feeds.
+          Practical guides on RSS, attention hygiene, content curation, and intentional reading.
+          New to RSS? Start with <Link href="/blog/best-rss-readers-android-2026/">the best Android RSS readers</Link>, then learn <Link href="/blog/find-rss-feed-url-any-website/">how to find any feed URL</Link> or <Link href="/blog/how-to-get-youtube-channel-rss-feed/">follow YouTube without the algorithm</Link>.
         </p>
       </section>
 

@@ -29,7 +29,7 @@ export function organizationLd() {
     description: SITE.description,
     founder: { '@type': 'Person', name: SITE.author, url: SITE.authorUrl },
     foundingDate: SITE.founded,
-    sameAs: [SITE.instagram, SITE.authorUrl],
+    sameAs: [SITE.instagram, SITE.app.uptodown],
     contactPoint: [
       {
         '@type': 'ContactPoint',
@@ -169,6 +169,8 @@ export function articleLd(post: {
   isPartOf?: string;
 }) {
   const url = pageUrl(post.path);
+  const isPartOf = post.isPartOf ?? '/blog/';
+  const isPartOfId = isPartOf === '/blog/' ? `${SITE.url}/blog/#blog` : pageUrl(isPartOf);
   return {
     '@context': 'https://schema.org',
     '@type': post.type ?? 'Article',
@@ -197,7 +199,7 @@ export function articleLd(post: {
       post.keywords && post.keywords.length
         ? post.keywords
         : ['RSS', 'Curated Feeds', 'productivity', 'content curation'],
-    isPartOf: { '@id': pageUrl(post.isPartOf ?? '/blog/') },
+    isPartOf: { '@id': isPartOfId },
     copyrightHolder: { '@id': ORG_ID },
     license: 'https://creativecommons.org/licenses/by/4.0/',
     isAccessibleForFree: true,
@@ -301,12 +303,15 @@ export function faqPageLd(qa: { q: string; a: string }[], url: string): Record<s
   };
 }
 
-/** QAPage for Q&A sections on newer pages (never FAQPage, never HowTo). */
+/**
+ * Editorial Q&A sections. FAQPage is the correct schema for single-answer
+ * editorial Q&A; QAPage is for user-submitted multi-answer forums.
+ */
 export function qaPageLd(qa: { q: string; a: string }[], url: string): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
-    '@type': 'QAPage',
-    '@id': `${url}#qa`,
+    '@type': 'FAQPage',
+    '@id': `${url}#faq`,
     url,
     mainEntity: qa.map((item) => ({
       '@type': 'Question',

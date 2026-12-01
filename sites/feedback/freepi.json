@@ -1,0 +1,9 @@
+{
+  "title": "Curated Feeds — Reader Feedback",
+  "collections": {
+    "feedback": {
+      "rule": "private-inbox",
+      "fields": ["handle", "version", "kind", "message"]
+    }
+  }
+}

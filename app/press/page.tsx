@@ -45,11 +45,11 @@ const swatches = [
 const faqs = [
   {
     q: 'Can we use the screenshots and app icon in coverage?',
-    a: 'Yes. The app icon, the social card, and every screenshot on this site are free to use in articles, videos, and podcasts about Curated Feeds. A credit or link back to curatedfeeds.web.app is appreciated but not required.',
+    a: 'Yes. The app icon, the social card, and every screenshot on this site are free to use in articles, videos, and podcasts about Curated Feeds. A credit or link back to curatedfeeds.web.app (or curatedfeeds.vercel.app) is appreciated but not required.',
   },
   {
     q: 'Where can we download the app to check the claims in this kit?',
-    a: 'The current version is a free download on Uptodown. No account, no payment, and no store listing gate. The changelog at curatedfeeds.web.app/changelog/ lists what each public build changed, so claims about features can be checked against the version you install.',
+    a: 'The current version is a free download on Uptodown. No account, no payment, and no store listing gate. The changelog at curatedfeeds.web.app/changelog/ (also at curatedfeeds.vercel.app/changelog/) lists what each public build changed, so claims about features can be checked against the version you install.',
   },
   {
     q: 'Is there an embargo or a press release schedule?',
@@ -136,8 +136,8 @@ export default function PressPage() {
                   Uptodown
                 </a>{' '}
                 ·{' '}
-                <a href={SITE.app.uptodown} target="_blank" rel="noopener noreferrer">
-                  Uptodown
+                <a href={SITE.app.apk} target="_blank" rel="noopener noreferrer">
+                  Direct APK
                 </a>
               </span>
             </li>
@@ -208,9 +208,15 @@ export default function PressPage() {
             </li>
             <li>
               <span>Website</span>
-              <a href={SITE.authorUrl} target="_blank" rel="noopener noreferrer">
-                curatedfeeds.web.app
-              </a>
+              <span>
+                <a href={SITE.authorUrl} target="_blank" rel="noopener noreferrer">
+                  curatedfeeds.web.app
+                </a>
+                {' · '}
+                <a href="https://curatedfeeds.vercel.app" target="_blank" rel="noopener noreferrer">
+                  curatedfeeds.vercel.app
+                </a>
+              </span>
             </li>
             <li>
               <span>Response time</span>

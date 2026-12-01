@@ -193,7 +193,7 @@ const POST_META: PostMeta[] = [
     excerpt:
       'Ten Android RSS readers compared for 2027 on privacy, price, offline reading, gesture ergonomics, and freedom from algorithm traps.',
     datePublished: '2026-11-22',
-    dateModified: '2026-11-22',
+    dateModified: '2026-11-30',
     category: 'Comparisons',
     tags: ['RSS', 'Comparison', 'Android', '2027'],
     keywords: [
@@ -216,7 +216,7 @@ const POST_META: PostMeta[] = [
     excerpt:
       'The universal YouTube RSS URL format, how to locate any channel ID in seconds, and how to follow creators without algorithmic rabbit holes.',
     datePublished: '2026-11-22',
-    dateModified: '2026-11-22',
+    dateModified: '2026-11-30',
     category: 'How-to',
     tags: ['RSS', 'How-to', 'YouTube', '2027'],
     keywords: [
@@ -237,7 +237,7 @@ const POST_META: PostMeta[] = [
     excerpt:
       'Subreddit feeds, multireddit combinations, and search query feeds: how to read Reddit discussions cleanly via RSS in 2027.',
     datePublished: '2026-11-22',
-    dateModified: '2026-11-22',
+    dateModified: '2026-11-30',
     category: 'How-to',
     tags: ['RSS', 'How-to', 'Reddit', '2027'],
     keywords: [
@@ -258,7 +258,7 @@ const POST_META: PostMeta[] = [
     excerpt:
       'Free your email inbox by reading Substack publications in your personal RSS reader: standard URLs, custom domains, and distraction-free triage.',
     datePublished: '2026-11-22',
-    dateModified: '2026-11-22',
+    dateModified: '2026-11-30',
     category: 'How-to',
     tags: ['RSS', 'How-to', 'Substack', 'Newsletters', '2027'],
     keywords: [
@@ -278,7 +278,7 @@ const POST_META: PostMeta[] = [
     excerpt:
       'Native GitHub Atom feeds for releases, tags, and commits: monitor open-source frameworks and libraries directly in your reader.',
     datePublished: '2026-11-22',
-    dateModified: '2026-11-22',
+    dateModified: '2026-11-30',
     category: 'How-to',
     tags: ['RSS', 'How-to', 'GitHub', 'Developer', '2027'],
     keywords: [
@@ -355,6 +355,72 @@ const POST_META: PostMeta[] = [
       'mindful smartphone reading 2027',
       'offline android news reader',
       'ad free android apps list',
+    ],
+  },
+  {
+    slug: 'follow-podcasts-with-rss-2027',
+    title: 'How to Follow Podcasts with RSS in 2027 (Without App Lock-In)',
+    description:
+      'How to find podcast RSS feeds, follow show notes and episodes in your RSS reader, and avoid podcast app lock-in in 2027.',
+    excerpt:
+      'Podcasts are built on RSS. Learn how to find a show’s feed URL, follow episodes and show notes, and keep your podcast subscriptions portable in 2027.',
+    datePublished: '2026-12-01',
+    dateModified: '2026-12-01',
+    category: 'How-to',
+    tags: ['RSS', 'Podcasts', 'How-to', 'Audio', '2027'],
+    keywords: [
+      'podcast rss feed 2027',
+      'how to find podcast rss feed',
+      'follow podcasts with rss',
+      'podcast feed url',
+      'rss podcast reader',
+      'podcast app lock-in',
+      'audio rss feed',
+      'subscribe to podcast via rss',
+    ],
+  },
+  {
+    slug: 'follow-mastodon-bluesky-rss-2027',
+    title: 'How to Follow Mastodon and Bluesky with RSS in 2027',
+    description:
+      'Follow Mastodon accounts, hashtags, and Bluesky profiles with RSS in 2027. Get open-web social updates in your reader without algorithmic feeds.',
+    excerpt:
+      'You can follow Mastodon and Bluesky through RSS. Here are the feed URL patterns, what they include, and how to add social updates to a calm reading workflow.',
+    datePublished: '2026-12-01',
+    dateModified: '2026-12-01',
+    category: 'How-to',
+    tags: ['RSS', 'Mastodon', 'Bluesky', 'Fediverse', 'How-to', '2027'],
+    keywords: [
+      'mastodon rss feed 2027',
+      'bluesky rss feed 2027',
+      'follow mastodon with rss',
+      'follow bluesky with rss',
+      'fediverse rss feed',
+      'social media rss reader',
+      'mastodon profile rss url',
+      'bluesky profile rss url',
+    ],
+  },
+  {
+    slug: 'build-rss-starter-pack-opml-2027',
+    title: 'How to Build a Personal RSS Starter Pack with OPML in 2027',
+    description:
+      'Build a personal RSS starter pack with OPML in 2027. Learn how to choose feeds, organize folders, export OPML, and move your subscriptions between readers.',
+    excerpt:
+      'A practical guide to building your own RSS starter pack: pick high-signal feeds, organize them, export OPML, and keep your reading setup portable across apps.',
+    datePublished: '2026-12-01',
+    dateModified: '2026-12-01',
+    category: 'Guide',
+    tags: ['RSS', 'OPML', 'Productivity', 'How-to', '2027'],
+    keywords: [
+      'rss starter pack 2027',
+      'opml starter pack',
+      'how to create opml file',
+      'export rss feeds opml',
+      'import opml rss reader',
+      'rss feed organization',
+      'personal rss setup',
+      'portable rss subscriptions',
     ],
   },
 ];

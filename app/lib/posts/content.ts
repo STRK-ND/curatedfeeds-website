@@ -277,138 +277,244 @@ ${qaHtml(BEST_READERS_QA)}
   'best-rss-readers-android-2027': {
     schemaType: 'BlogPosting',
     apps: ['Curated Feeds', 'Feedly', 'Inoreader', 'Feeder', 'FeedFlow', 'Read You', 'NewsBlur', 'Readwise Reader', 'Capy Reader', 'The Old Reader'],
+    qa: BEST_READERS_QA,
     body: `
-<p><em>Ten Android RSS readers tested and ranked for 2027 on privacy, price, offline performance, gesture ergonomics, and freedom from algorithm traps.</em></p>
-<p>Heading into 2027, the mobile content landscape has become more hostile than ever. Social platforms and algorithmic news feeds optimize exclusively for rage and screen time, burying creators behind sponsored reels and paywalled snippets. RSS remains the antidote: quiet, chronological, and entirely under your control.</p>
-<p>We tested ten Android RSS readers to determine the best picks for different reading habits heading into 2027. None of these placements are sponsored.</p>
-<h2>Top Android RSS Readers for 2027 at a Glance</h2>
+<p><em>Ten Android RSS readers tested in 2027, evaluated for privacy, speed, offline reading, and how much of your attention they actually protect.</em></p>
+<p>The Android RSS reader landscape in 2027 is split between two philosophies. On one side are account-based services that sync, summarize, and sometimes monetize your reading through subscriptions or data. On the other are local-first readers that keep your feed list on your device and get out of the way. Neither approach is wrong for everyone, but the trade-offs matter more than most "best of" lists admit.</p>
+<p>This guide compares ten Android RSS readers on the criteria that actually affect daily use: account requirements, privacy model, offline behavior, platform support, and what you pay for. If you want the short answer: pick <strong>Curated Feeds</strong> for a free, private, accountless Android reader; pick <strong>Feedly</strong> or <strong>Inoreader</strong> if you need cloud sync and heavy automation; pick <strong>Read You</strong> or <strong>Capy Reader</strong> if you want an open-source client.</p>
+
+<h2>How we evaluated these readers</h2>
+<p>We looked at each app as a daily reading tool, not a feature checklist. The questions that mattered:</p>
+<ul>
+  <li><strong>Account required?</strong> Can you start reading without handing over an email address?</li>
+  <li><strong>Where does data live?</strong> On your device, on the vendor's servers, or on a server you control?</li>
+  <li><strong>Offline reading.</strong> Can you catch up on a flight or commute without a connection?</li>
+  <li><strong>Distraction level.</strong> Does the app help you read, or does it push recommendations, ads, and engagement loops?</li>
+  <li><strong>Real cost.</strong> What do you actually get for free, and what is locked behind a subscription?</li>
+</ul>
+
+<h2>Quick comparison</h2>
 <div class="table-wrap">
 <table class="data-table" aria-label="Ten Android RSS readers compared for 2027">
-<thead><tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Account Required</th><th scope="col">Offline Support</th><th scope="col">Best Fit</th></tr></thead>
-<tbody>
-<tr><td>Curated Feeds</td><td>Free forever ($0)</td><td>No</td><td>Full article cache</td><td>Zero-account privacy & fast card triage</td></tr>
-<tr><td>Feedly</td><td>Free tier / Pro from $6/mo</td><td>Yes</td><td>Yes</td><td>Cross-device sync & web reader</td></tr>
-<tr><td>Inoreader</td><td>Free to 150 feeds / Pro from $7.50/mo</td><td>Yes</td><td>Yes</td><td>Advanced automation rules & keyword filters</td></tr>
-<tr><td>Feeder</td><td>Free, open source (GPL-3)</td><td>No</td><td>Yes</td><td>Traditional open-source headline list</td></tr>
-<tr><td>FeedFlow</td><td>Free, open source</td><td>No</td><td>Webview cache</td><td>Minimalist desktop-and-mobile reader</td></tr>
-<tr><td>Read You</td><td>Free, open source</td><td>No</td><td>Yes</td><td>Material You / Reeder design fans</td></tr>
-<tr><td>NewsBlur</td><td>Free to 64 sites / $36/yr</td><td>Yes</td><td>Limited</td><td>Intelligence training & social blurblogs</td></tr>
-<tr><td>Readwise Reader</td><td>Paid subscription</td><td>Yes</td><td>Full</td><td>All-in-one RSS, read-it-later & PDF highlights</td></tr>
-<tr><td>Capy Reader</td><td>Free, open source</td><td>Optional</td><td>Yes</td><td>Fast sync client for FreshRSS / Fever</td></tr>
-<tr><td>The Old Reader</td><td>Free to 100 feeds / Paid</td><td>Yes</td><td>Web/app sync</td><td>Nostalgic Google Reader community feel</td></tr>
-</tbody>
+  <thead>
+    <tr><th>App</th><th>Price</th><th>Account</th><th>Data model</th><th>Best for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Curated Feeds</td><td>Free</td><td>No</td><td>Local on-device</td><td>Private, distraction-free Android reading</td></tr>
+    <tr><td>Feedly</td><td>Free / Pro+</td><td>Yes</td><td>Cloud</td><td>AI summaries and team research</td></tr>
+    <tr><td>Inoreader</td><td>Free / Paid</td><td>Yes</td><td>Cloud</td><td>Rules, filters, power workflows</td></tr>
+    <tr><td>Feeder</td><td>Free / Plus</td><td>Optional</td><td>Cloud sync optional</td><td>Modern UI across Android and desktop</td></tr>
+    <tr><td>FeedFlow</td><td>Free</td><td>No (local)</td><td>Local or self-hosted</td><td>Minimalist, open-source syncing</td></tr>
+    <tr><td>Read You</td><td>Free</td><td>No</td><td>Local</td><td>Material You open-source reader</td></tr>
+    <tr><td>NewsBlur</td><td>Free / Premium</td><td>Yes</td><td>Cloud</td><td>Story intelligence and training</td></tr>
+    <tr><td>Readwise Reader</td><td>Paid</td><td>Yes</td><td>Cloud</td><td>Highlighting and knowledge workflows</td></tr>
+    <tr><td>Capy Reader</td><td>Free</td><td>No</td><td>Local</td><td>Clean open-source Android client</td></tr>
+    <tr><td>The Old Reader</td><td>Free / Paid</td><td>Yes</td><td>Cloud</td><td>Simple web-first reading</td></tr>
+  </tbody>
 </table>
 </div>
-<h2>1. Curated Feeds: The Best No-Account Reader for 2027</h2>
-<p>Curated Feeds is built for users who refuse to log in to read the news. Operating entirely on your Android phone with zero server infrastructure, version ${SITE.app.version} (about ${APK_MB} MB) turns your unread feeds into a tactile stack of cards.</p>
-<p>Instead of managing overwhelming lists with thousands of unread items, you swipe right to save what matters and swipe left to dismiss the rest. Articles are automatically cached on first open so your morning commute on the subway or flight remains completely uninterrupted.</p>
-<h2>2. Feedly: The Cross-Platform Giant</h2>
-<p>If your reading spans an Android phone, an iPad, and a corporate MacBook, Feedly remains the most versatile ecosystem. Its cloud backend synchronizes unread states seamlessly across all clients. The trade-off is mandatory account creation, data storage on Feedly servers, and increasingly aggressive upsells toward paid AI tiers.</p>
-<h2>3. Inoreader: Power Filters for Information Firehoses</h2>
-<p>Inoreader is the developer and researcher favorite when following hundreds of high-cadence feeds. Its server-side rule engine can automatically tag, star, forward, or deduplicate articles before you even open the app. The free tier is capped at 150 feeds.</p>
-<h2>4. Feeder & FeedFlow: Trusted Open Source Picks</h2>
-<p>Both Feeder and FeedFlow provide clean, tracker-free alternatives available on F-Droid. Feeder offers a traditional, familiar headline list, while FeedFlow keeps UI elements to an absolute minimum.</p>
-<h2>5. Read You: The Material You Aesthetic Leader</h2>
-<p>For fans of Google's Material Design 3 and iOS Reeder aesthetics, Read You provides smooth animations and dynamic Android wallpaper-based theming. It requires manual installation via GitHub or F-Droid and targets self-hosted sync backends.</p>
-<h2>How to Choose Your 2027 Setup</h2>
-<p>If you read on multiple devices daily, pick an account-based service like Feedly or Inoreader. But if you do your primary reading on your phone and care about battery life, zero telemetry, and avoiding subscription fatigue, download Curated Feeds directly to experience true distraction-free reading.</p>
+
+<h2>1. Curated Feeds — Best for privacy-first Android reading</h2>
+<p>Curated Feeds is built around a simple constraint: your reading list belongs on your device. There is no account to create, no cloud profile to maintain, and no algorithm deciding what you should see next. You add feeds, read articles, and close the app.</p>
+<p>It handles the feed types people actually use in 2027: standard RSS/Atom sites, YouTube channels, Reddit communities, podcasts, and newsletters. The app stays lightweight (around ~6.5 MB) and works well offline, which makes it a good fit for commuters and anyone tired of heavy, ad-supported readers.</p>
+<p><strong>Best for:</strong> Android users who want a fast, free, accountless reader with no tracking.</p>
+<p><strong>Trade-off:</strong> Android-only, no cloud sync between devices.</p>
+
+<h2>2. Feedly — Best for AI-assisted research</h2>
+<p>Feedly has moved far beyond a basic RSS reader. Its Leo AI assistant can summarize, prioritize, and filter large volumes of content, which is genuinely useful for market research or competitive monitoring. The trade-off is cost and complexity: the most powerful features sit behind Pro+ pricing, and the app is heavier than a traditional reader.</p>
+<p><strong>Best for:</strong> Teams and researchers who need AI filtering across many sources.</p>
+<p><strong>Trade-off:</strong> Account required; premium pricing; more product than some readers want.</p>
+
+<h2>3. Inoreader — Best for power-user automation</h2>
+<p>Inoreader is the Swiss Army knife of RSS. Rules, filters, saved searches, and integrations let you build workflows that route content like email. If you want to monitor keywords, tag articles automatically, or push items to other services, Inoreader can do it. The learning curve is real, and the free tier has limits.</p>
+<p><strong>Best for:</strong> Power users who want fine-grained control and automation.</p>
+<p><strong>Trade-off:</strong> Complex setup; cloud account; many features gated behind paid plans.</p>
+
+<h2>4. Feeder — Best for a polished cross-device experience</h2>
+<p>Feeder offers a clean Material Design interface and good cross-device syncing. It sits in a comfortable middle ground: easier than Inoreader, more modern than many legacy readers. Filters, advanced rules, and some convenience features require Feeder Plus.</p>
+<p><strong>Best for:</strong> Readers who use Android and desktop and want a modern, synced experience.</p>
+<p><strong>Trade-off:</strong> Best experience comes with a subscription; account needed for sync.</p>
+
+<h2>5. FeedFlow — Best for minimalist self-hosters</h2>
+<p>FeedFlow is a strong open-source option for people who want simplicity without giving up control. It can work locally or connect to a self-hosted service like FreshRSS or Miniflux. It doesn't chase rich media cards or AI features; it focuses on fast, clean reading.</p>
+<p><strong>Best for:</strong> Self-hosters and open-source users who want a lightweight reader.</p>
+<p><strong>Trade-off:</strong> Fewer rich content integrations than Curated Feeds; sync requires your own setup.</p>
+
+<h2>6. Read You — Best Material You open-source reader</h2>
+<p>Read You is popular with Android users who want a native-feeling, open-source RSS app. Its Material You design fits well on modern Android, and it stays close to the "just read feeds" philosophy. It's a good choice if you value open-source software and visual polish over commercial integrations.</p>
+<p><strong>Best for:</strong> Android users who want an open-source, Material You reader.</p>
+<p><strong>Trade-off:</strong> Smaller ecosystem and fewer built-in content-source integrations.</p>
+
+<h2>7. NewsBlur — Best for training your feed</h2>
+<p>NewsBlur has been around for years and still has a loyal following because of its story training and intelligence features. You can teach it what you like and hide what you don't. It's more hands-on than a minimalist reader, but useful if you want control over signal quality inside a large feed collection.</p>
+<p><strong>Best for:</strong> Readers who want to train and filter stories over time.</p>
+<p><strong>Trade-off:</strong> Account required; interface feels less modern than newer apps.</p>
+
+<h2>8. Readwise Reader — Best for highlights and knowledge work</h2>
+<p>Readwise Reader is less a traditional RSS reader and more a read-later/knowledge workflow tool that also supports feeds. If you highlight heavily, export to note-taking systems, or treat reading as research input, it's powerful. If you just want to read morning headlines, it's overkill and paid.</p>
+<p><strong>Best for:</strong> Knowledge workers who highlight, annotate, and connect reading to notes.</p>
+<p><strong>Trade-off:</strong> Paid product; heavier workflow than simple RSS reading.</p>
+
+<h2>9. Capy Reader — Best clean open-source Android client</h2>
+<p>Capy Reader is a clean, focused Android RSS client with an open-source codebase. It appeals to users who want a straightforward reading experience without commercial baggage. It's a good option to evaluate if you like Read You's philosophy but want a different interface.</p>
+<p><strong>Best for:</strong> Users who want a simple, open-source Android RSS client.</p>
+<p><strong>Trade-off:</strong> Smaller feature set and community than established commercial apps.</p>
+
+<h2>10. The Old Reader — Best for simple web-first reading</h2>
+<p>The Old Reader keeps the classic RSS experience alive. It's straightforward, familiar, and easy to understand. It won't win on cutting-edge Android features, but it remains a comfortable option for people who want a simple, web-first feed reader with optional social/sharing features.</p>
+<p><strong>Best for:</strong> Readers who want a classic, no-fuss RSS experience.</p>
+<p><strong>Trade-off:</strong> Less Android-native polish; account-based service.</p>
+
+<h2>Which RSS reader should you choose?</h2>
+<p>The right choice depends on what you are optimizing for:</p>
+<ul>
+  <li><strong>Privacy and simplicity:</strong> Curated Feeds or Read You.</li>
+  <li><strong>AI summaries and research:</strong> Feedly.</li>
+  <li><strong>Automation and rules:</strong> Inoreader.</li>
+  <li><strong>Self-hosted control:</strong> FeedFlow with FreshRSS/Miniflux.</li>
+  <li><strong>Knowledge workflows:</strong> Readwise Reader.</li>
+</ul>
+<p>If your goal is to read on Android without creating an account, without ads, and without giving a cloud service your reading habits, <a href="/">Curated Feeds</a> is the most direct fit. Download the APK, add a few feeds, and see whether a quieter reader changes how you keep up with the web.</p>
+  ${qaHtml(BEST_READERS_QA)}
     `,
   },
   'how-to-get-youtube-channel-rss-feed': {
     schemaType: 'HowTo',
     body: `
-<p><em>Follow your favorite YouTube creators in 2027 without algorithmic rabbit holes, sponsored shorts, or mandatory Google logins.</em></p>
-<p>YouTube's mobile app is engineered to hijack your attention. You open the app to watch a 5-minute tech review, and 45 minutes later you are trapped in an endless stream of autoplaying Shorts and algorithmic recommendations. Every YouTube channel quietly maintains a direct, real-time RSS feed that broadcasts new video uploads the second they go live.</p>
-<h2>The Universal YouTube RSS Feed URL Format</h2>
-<p>Every YouTube channel feed follows this simple URL structure:</p>
-<p><code>https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID</code></p>
-<p>All you need to locate is the creator's unique 24-character <strong>Channel ID</strong> (which starts with <code>UC</code>).</p>
-<h2>How to Find Any YouTube Channel ID in Seconds</h2>
+<p><em>Follow YouTube channels in your RSS reader without algorithmic recommendations, Shorts, or a mandatory Google login.</em></p>
+<p>YouTube still publishes RSS feeds for channels, even though it doesn't advertise them. That means you can follow creators alongside blogs, newsletters, and podcasts in one reader. The trade-off is simple: you get new-video notifications in a clean feed, but you watch on YouTube when you open a video.</p>
+
+<h2>Method 1: Use the channel ID (most reliable)</h2>
+<p>Every YouTube channel has a channel ID that starts with <code>UC</code>. Once you have it, the RSS feed URL is:</p>
+<pre><code>https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID</code></pre>
+<p>To find the channel ID:</p>
 <ol>
-<li><strong>Using our automated tool:</strong> Simply paste the creator's YouTube URL into our free <a href="/tools/find-feed/">RSS Feed Finder</a>. The tool extracts the feed link automatically.</li>
-<li><strong>From the page source:</strong> On any desktop browser, visit the channel page (e.g., <code>youtube.com/@mkbhd</code>), right-click and choose <em>View Page Source</em> (or press Ctrl+U), search (Ctrl+F) for <code>itemprop="channelId"</code> or <code>"channelId":"</code>. Copy the 24-character string starting with <code>UC</code>.</li>
-<li><strong>Form the feed URL:</strong> Combine the prefix with your ID. For example, Marques Brownlee's Channel ID is <code>UCBJycsmduvYEL83R_U4JriQ</code>, making his direct feed: <code>https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ</code>.</li>
+  <li>Open the channel page on YouTube.</li>
+  <li>View the page source or use YouTube's "Share channel" / "About" info.</li>
+  <li>Look for a URL containing <code>/channel/UC...</code> or the <code>channel_id</code> value.</li>
+  <li>Replace <code>CHANNEL_ID</code> in the feed URL above.</li>
 </ol>
-<h2>How to Subscribe to a YouTube Playlist via RSS</h2>
-<p>You can also follow specific video playlists (like a tutorial series or podcast season) rather than an entire channel. The URL format is:</p>
-<p><code>https://www.youtube.com/feeds/videos.xml?playlist_id=PLAYLIST_ID</code></p>
-<p>Simply copy the playlist ID from any playlist link (the string following <code>list=</code>) and append it to the address above.</p>
-<h2>Why Read YouTube Feeds in Curated Feeds?</h2>
+
+<h2>Method 2: Use a channel URL or @handle</h2>
+<p>Some RSS readers, including <a href="/">Curated Feeds</a>, can resolve a YouTube channel URL directly. Paste the channel URL (for example <code>https://www.youtube.com/@verge</code>) into the reader's add-feed field. If the reader supports feed discovery, it will find the RSS feed automatically.</p>
+<p>If your reader doesn't resolve handles, use Method 1 with the channel ID. Handles like <code>@name</code> are convenient, but the channel-ID feed URL is the most stable format.</p>
+
+<h2>Method 3: From a video or playlist</h2>
+<p>If you're on a video page, click the channel name to get to the channel, then use Method 1 or 2. For playlists, YouTube also supports playlist feeds:</p>
+<pre><code>https://www.youtube.com/feeds/videos.xml?playlist_id=PLAYLIST_ID</code></pre>
+<p>Playlist feeds are useful when you only want updates from a specific series, not every upload from the channel.</p>
+
+<h2>What you get (and what you don't)</h2>
 <ul>
-<li><strong>No Recommended Videos:</strong> You only see uploads from channels you explicitly chose to follow.</li>
-<li><strong>Zero Distraction Shorts:</strong> YouTube Shorts are not force-fed into your timeline.</li>
-<li><strong>Offline Watch Later Queue:</strong> In Curated Feeds, swipe right to save video alerts into your Saved deck to watch whenever you have dedicated downtime.</li>
+  <li><strong>You get:</strong> new video titles, publish dates, thumbnails/metadata in the feed, and a clean chronological list.</li>
+  <li><strong>You don't get:</strong> YouTube's algorithmic Home feed, Shorts shelf, comments, or watch-next recommendations inside the RSS reader.</li>
+  <li><strong>Playback:</strong> opening a video usually takes you to YouTube or an embedded player, depending on your reader.</li>
 </ul>
-<p>Download <a href="${SITE.app.apk}">Curated Feeds APK</a> to start building your clean YouTube video feed today.</p>
+
+<h2>Tips for a cleaner YouTube feed</h2>
+<p>Put YouTube channels in a dedicated folder or category so they don't drown out text posts. In Curated Feeds, YouTube feeds appear as content cards, making it easy to scan new uploads and decide what to watch intentionally. For more on building a calmer reading routine, see <a href="/blog/distraction-free-morning-reading-routine/">the distraction-free morning routine</a>.</p>
     `,
   },
   'how-to-get-reddit-rss-feeds': {
     schemaType: 'HowTo',
     body: `
-<p><em>Read subreddits, multireddits, and user posts cleanly in 2027 without third-party API restrictions, promoted ads, or account logins.</em></p>
-<p>Since Reddit's API changes and mobile app redesigns, casual browsing has become cluttered with promoted ads, pop-ups prompting you to log in, and algorithmically injected recommendations. Few users know that Reddit continues to publish full RSS feeds for virtually every public community and search query.</p>
-<h2>1. Subreddit RSS Feeds</h2>
-<p>To follow any subreddit, simply append <code>.rss</code> to the standard URL:</p>
-<p><code>https://www.reddit.com/r/technology/.rss</code></p>
-<p>You can also filter by sorting criteria:</p>
+<p><em>Follow Reddit communities and searches in RSS without the Reddit app, infinite scroll, or notification noise.</em></p>
+<p>Reddit has native RSS support for most public feeds. You can subscribe to a subreddit, a user's posts, or even a search result. The feed gives you titles and links in chronological order - no "Best", no "Popular", no algorithmic reshuffling.</p>
+
+<h2>Subreddit RSS feed</h2>
+<p>Append <code>.rss</code> to any public subreddit URL:</p>
+<pre><code>https://www.reddit.com/r/SUBREDDIT/.rss</code></pre>
+<p>Examples:</p>
 <ul>
-<li><strong>Top posts of the week:</strong> <code>https://www.reddit.com/r/android/.rss?sort=top&t=week</code></li>
-<li><strong>Newest submissions:</strong> <code>https://www.reddit.com/r/webdev/new/.rss</code></li>
+  <li><code>https://www.reddit.com/r/android/.rss</code></li>
+  <li><code>https://www.reddit.com/r/selfhosted/.rss</code></li>
+  <li><code>https://www.reddit.com/r/rss/.rss</code></li>
 </ul>
-<h2>2. Combining Multiple Subreddits (Multireddit Feeds)</h2>
-<p>Instead of adding ten separate feeds for related communities, combine them into a single streamlined feed using the <code>+</code> operator:</p>
-<p><code>https://www.reddit.com/r/technology+programming+science/.rss</code></p>
-<p>This delivers a unified, chronological feed across all three subreddits in one single subscription.</p>
-<h2>3. Reddit Search Query Feeds</h2>
-<p>You can even monitor specific keywords or product releases across the entirety of Reddit:</p>
-<p><code>https://www.reddit.com/search.rss?q=flutter+android&sort=new</code></p>
-<h2>Why Follow Reddit in Curated Feeds?</h2>
-<p>When you subscribe to a subreddit feed in Curated Feeds on Android, you get a calm, distraction-free card deck. No comments sections baiting arguments, no promoted brand posts, and no data tracking your browsing behavior. Swipe right to save insightful guides; swipe left to clear the rest.</p>
+
+<h2>User and multireddit feeds</h2>
+<p>You can also follow a public user's posts:</p>
+<pre><code>https://www.reddit.com/user/USERNAME/.rss</code></pre>
+<p>For multireddits, use the multireddit URL with <code>.rss</code> appended. Availability can depend on whether the multireddit is public.</p>
+
+<h2>Search and filtered feeds</h2>
+<p>Reddit search results can also be consumed as RSS. Use the search URL and add <code>.rss</code> or the RSS parameter, for example:</p>
+<pre><code>https://www.reddit.com/r/android/search.rss?q=rss+reader&amp;restrict_sr=1&amp;sort=new</code></pre>
+<p>This is useful for monitoring a topic without subscribing to every post in a busy subreddit.</p>
+
+<h2>Limitations to know</h2>
+<ul>
+  <li><strong>Public content only.</strong> Private subreddits, quarantined communities, or restricted content may not be accessible via RSS.</li>
+  <li><strong>Rate limits.</strong> Reddit can rate-limit aggressive fetching. A normal RSS reader polling schedule is usually fine.</li>
+  <li><strong>Comments.</strong> Post feeds usually link to discussions; full comment threads aren't the same as reading in the Reddit app.</li>
+</ul>
+
+<h2>Why follow Reddit via RSS</h2>
+<p>RSS turns Reddit into a source you check intentionally. Instead of getting pulled into trending posts and comment rabbit holes, you see new posts from communities you chose. In <a href="/">Curated Feeds</a>, Reddit feeds can be organized alongside blogs and YouTube channels so your morning reading stays in one place. For more feed URL patterns, see <a href="/blog/find-rss-feed-url-any-website/">how to find the RSS feed URL for any website</a>.</p>
     `,
   },
   'how-to-follow-substack-with-rss': {
     schemaType: 'HowTo',
     body: `
-<p><em>Free your email inbox in 2027 by moving long-form Substack newsletters into your personal RSS reader.</em></p>
-<p>Substack has revolutionized independent writing, but subscribing to a dozen writers can quickly destroy your email inbox. Your critical personal and work messages get buried under 3,000-word essays and weekly roundups.</p>
-<p>Fortunately, every Substack publication automatically generates an open RSS feed. You can read every public post in an RSS reader without giving away your email address.</p>
-<h2>Standard Substack RSS Feed URL Format</h2>
-<p>For any publication hosted on Substack's default domain, simply add <code>/feed</code> to the publication URL:</p>
-<p><code>https://authorname.substack.com/feed</code></p>
-<p>For example, if the publication is <code>pragmaticengineer.substack.com</code>, the RSS feed is:</p>
-<p><code>https://pragmaticengineer.substack.com/feed</code></p>
-<h2>Substack Publications with Custom Domains</h2>
-<p>Many popular publications use their own custom domain name (e.g., <code>newsletter.pragmaticengineer.com</code>). The rule remains identical:</p>
-<p><code>https://customdomain.com/feed</code></p>
-<p>If you are unsure whether a custom domain supports RSS, paste the URL into our <a href="/tools/find-feed/">RSS Feed Finder tool</a> to verify the endpoint instantly.</p>
-<h2>Free vs Paid Substack Articles</h2>
-<p>Substack's public RSS feed delivers full text for all free articles. If a writer publishes a post reserved strictly for paid subscribers, the RSS feed will display the public teaser with a link to read the full issue on the web. This makes RSS the perfect way to sample new writers without inbox commitment.</p>
-<h2>The Better Way to Read Newsletters in 2027</h2>
-<p>Newsletters are meant for quiet, intentional reading—not quick replies during the workday. In Curated Feeds, your Substack articles arrive cleanly formatted, stored offline on your device, and completely isolated from your work email notifications.</p>
+<p><em>Read Substack newsletters in your RSS reader instead of your email inbox - no algorithm, no clutter, just the posts you asked for.</em></p>
+<p>Most Substack publications expose an RSS feed. That means you can follow writers in the same reader you use for blogs, YouTube, and Reddit. It's a good option if you want newsletter content without giving every writer another slot in your email inbox.</p>
+
+<h2>The Substack RSS URL pattern</h2>
+<p>For most Substack publications, add <code>/feed</code> to the publication URL:</p>
+<pre><code>https://PUBLICATION.substack.com/feed</code></pre>
+<p>Examples:</p>
+<ul>
+  <li><code>https://platformer.substack.com/feed</code></li>
+  <li><code>https://astralcodexten.substack.com/feed</code></li>
+</ul>
+
+<h2>Custom domains</h2>
+<p>Some Substack writers use custom domains. The same pattern usually works:</p>
+<pre><code>https://example.com/feed</code></pre>
+<p>If that doesn't work, try viewing the page source and searching for <code>application/rss+xml</code> or <code>/feed</code>. You can also use <a href="/blog/find-rss-feed-url-any-website/">feed discovery techniques</a> to locate the feed.</p>
+
+<h2>Free vs paid posts</h2>
+<p>RSS feeds typically include content the publication makes available publicly. Free posts show up normally. Paid/subscriber-only posts may appear as previews, partial content, or not at all depending on the publication's settings. RSS is not a way to bypass paywalls; it's a way to read public posts in a better interface.</p>
+
+<h2>Why use RSS for newsletters</h2>
+<ul>
+  <li><strong>Inbox control.</strong> Newsletters don't compete with personal email.</li>
+  <li><strong>One reading place.</strong> Blogs, newsletters, YouTube, and Reddit can live in one queue.</li>
+  <li><strong>No tracking pixels by default.</strong> Reading in an RSS reader can reduce email-style open tracking, though opening links still takes you to the web.</li>
+  <li><strong>Easy unsubscribing.</strong> Remove the feed and you're done.</li>
+</ul>
+<p>If you're moving newsletters out of email, pair this with <a href="/blog/read-newsletters-via-rss-2027/">Read Newsletters via RSS</a> for a full workflow. In <a href="/">Curated Feeds</a>, Substack feeds show up as clean article cards you can read on your schedule.</p>
     `,
   },
   'github-releases-commits-rss-feed': {
     schemaType: 'HowTo',
     body: `
-<p><em>Track open-source project releases, framework updates, and security tags in 2027 without noisy GitHub notifications.</em></p>
-<p>As a developer or tech enthusiast, keeping up with releases for dozens of libraries (like React, Flutter, Python, or Next.js) usually means either constantly checking GitHub or suffering through hundreds of notification emails.</p>
-<p>GitHub provides built-in, unauthenticated Atom/RSS feeds for every public repository. You can subscribe to releases, tags, or commit logs directly in any standard feed reader.</p>
-<h2>1. How to Track GitHub Releases via RSS</h2>
-<p>To receive an instant update whenever a repository cuts a new formal release, append <code>/releases.atom</code> to the repository URL:</p>
-<p><code>https://github.com/owner/repository/releases.atom</code></p>
-<p><strong>Real Examples:</strong></p>
+<p><em>Track GitHub releases, commits, and activity in RSS so you get software updates without living in your notifications tab.</em></p>
+<p>GitHub exposes Atom feeds for many public pages. They're useful for developers, sysadmins, and anyone who wants to follow project updates in a calm, chronological feed. Instead of checking repositories manually, let your RSS reader tell you when something ships.</p>
+
+<h2>Release feeds</h2>
+<p>The most useful GitHub feed is the releases feed:</p>
+<pre><code>https://github.com/OWNER/REPO/releases.atom</code></pre>
+<p>Use this for libraries, apps, or tools where you care about stable releases. It's lower noise than commits and usually includes release notes.</p>
+
+<h2>Commit feeds</h2>
+<p>To follow every commit on a branch:</p>
+<pre><code>https://github.com/OWNER/REPO/commits/BRANCH.atom</code></pre>
+<p>Example:</p>
+<pre><code>https://github.com/vercel/next.js/commits/canary.atom</code></pre>
+<p>Commit feeds are high volume on active repos. Use them when you really need to track changes closely.</p>
+
+<h2>Tags and other feeds</h2>
+<p>GitHub also provides feeds for tags and some activity views. Tags can be useful when a project tags releases but doesn't publish GitHub Releases:</p>
+<pre><code>https://github.com/OWNER/REPO/tags.atom</code></pre>
+<p>For private repositories, feed access depends on authentication and is generally not as simple as dropping a public URL into a reader. For public repos, RSS works well.</p>
+
+<h2>How to use GitHub feeds well</h2>
 <ul>
-<li><strong>Next.js Releases:</strong> <code>https://github.com/vercel/next.js/releases.atom</code></li>
-<li><strong>Flutter Framework Releases:</strong> <code>https://github.com/flutter/flutter/releases.atom</code></li>
-<li><strong>Linux Kernel Releases:</strong> <code>https://github.com/torvalds/linux/tags.atom</code></li>
+  <li><strong>Prefer releases over commits.</strong> Releases give signal; commits give raw activity.</li>
+  <li><strong>Group by project.</strong> Put dependency updates in one folder and favorite projects in another.</li>
+  <li><strong>Pair with changelogs.</strong> If a project publishes a changelog RSS feed, subscribe to that too.</li>
 </ul>
-<h2>2. How to Track Specific Repository Commits</h2>
-<p>If a project does not use formal GitHub Releases and you need to track main branch commits or changelogs, use the commits feed:</p>
-<p><code>https://github.com/owner/repository/commits.atom</code></p>
-<p>You can also track commits to a specific branch:</p>
-<p><code>https://github.com/owner/repository/commits/main.atom</code></p>
-<h2>Developer Triage on Android with Curated Feeds</h2>
-<p>Curated Feeds makes developer changelog monitoring effortless. Group your GitHub feeds under a dedicated <strong>"Dev"</strong> category. When a new major version drops, swipe right to keep the release notes cached for review, or swipe left to dismiss minor patch notices.</p>
+<p>In <a href="/">Curated Feeds</a>, GitHub feeds sit next to your tech blogs and newsletters, so you can review releases during a normal reading block instead of reacting to notifications all day. For more feed-discovery patterns, see <a href="/blog/find-rss-feed-url-any-website/">how to find RSS feed URLs</a>.</p>
     `,
   },
   'why-rss-is-making-a-comeback-2027': {
@@ -520,6 +626,132 @@ ${qaHtml(BEST_READERS_QA)}
 <h2>A Calmer Relationship with Technology</h2>
 <p>Your smartphone is a tool that should serve your life, not consume your hours. By replacing algorithmic feeds with Curated Feeds, you regain sovereignty over what you consume every day.</p>
 <p>Download the free, ad-free APK today and experience calm, focused reading on Android.</p>
+    `,
+  },
+  'follow-podcasts-with-rss-2027': {
+    schemaType: 'HowTo',
+    body: `
+<p><em>Podcasts are built on RSS. Learn how to find a show's feed URL, follow episodes in your reader, and keep your subscriptions portable in 2027.</em></p>
+<p>Every podcast you listen to already has an RSS feed behind it. Podcast apps like Apple Podcasts, Spotify, and Overcast use those feeds to discover and download episodes. The same feed can also be read in an RSS reader, which means you can follow show notes, episode releases, and related writing in one place - without being locked into a single podcast app.</p>
+
+<h2>Why follow podcasts with RSS</h2>
+<ul>
+  <li><strong>Portability.</strong> Your subscriptions are a list of feed URLs, not a vendor account. You can move them between apps with OPML.</li>
+  <li><strong>One reading queue.</strong> Episode releases can sit alongside blogs, newsletters, YouTube channels, and Reddit feeds.</li>
+  <li><strong>No lock-in.</strong> If a podcast app changes pricing, design, or recommendations, your feed list still works elsewhere.</li>
+  <li><strong>Show notes matter.</strong> Many podcasts publish useful links, transcripts, and references in their feed entries.</li>
+</ul>
+
+<h2>How to find a podcast RSS feed</h2>
+<h3>1. Check the podcast's website</h3>
+<p>Many shows link their RSS feed in the footer or on a "Subscribe" page. Look for "RSS", "Feed", or the standard feed icon. You can also use the techniques in <a href="/blog/find-rss-feed-url-any-website/">how to find the RSS feed URL for any website</a>.</p>
+
+<h3>2. Use a podcast directory</h3>
+<p>Podcast directories expose feed URLs. In Apple Podcasts, you can often find the show page and copy the feed URL from podcast tools or directories that surface it. Other directories and hosting platforms (Buzzsprout, Libsyn, Transistor, Podbean, etc.) usually make the RSS feed available in the show's public page or share options.</p>
+
+<h3>3. Check the page source</h3>
+<p>On the podcast's website, view source and search for <code>application/rss+xml</code> or a URL ending in <code>.rss</code>, <code>/feed</code>, or <code>.xml</code>. Podcast feeds are RSS feeds with audio enclosures, so they look like normal feed links.</p>
+
+<h2>What you get in an RSS reader</h2>
+<p>A podcast RSS feed typically includes episode titles, descriptions, publish dates, show notes, and an audio enclosure URL. In a general RSS reader, you'll usually see the episode as an article entry with its show notes and a link to the audio file. Dedicated podcast players handle playback features like queues, speed controls, and offline audio downloads; RSS readers are best for tracking releases and reading show notes.</p>
+
+<h2>A practical workflow</h2>
+<p>Use RSS to monitor releases and decide what to listen to, then open episodes in your preferred audio app when you want playback controls. If you want a calmer listening queue, subscribe only to shows you actually finish and review your subscriptions every few months. You can also keep podcast feeds in a dedicated "Podcasts" folder so they don't crowd out text reading.</p>
+
+<p>In <a href="/">Curated Feeds</a>, podcast feeds sit alongside your other sources, so you can catch new episodes during your normal reading block. For moving subscriptions between apps, see <a href="/blog/build-rss-starter-pack-opml-2027/">how to build a personal RSS starter pack with OPML</a>.</p>
+    `,
+  },
+  'follow-mastodon-bluesky-rss-2027': {
+    schemaType: 'HowTo',
+    body: `
+<p><em>Follow Mastodon accounts, hashtags, and Bluesky profiles with RSS in 2027. Get open-web social updates in your reader without algorithmic feeds.</em></p>
+<p>Social platforms don't have to be endless scrolling apps. Mastodon and Bluesky both expose public content in ways that can be followed through RSS, letting you read posts in a calm, chronological reader. This is useful when you want updates from specific people or topics without opening a social app and getting pulled into notifications.</p>
+
+<h2>Mastodon RSS feeds</h2>
+<p>Mastodon profiles and hashtags publish RSS feeds. The common profile pattern is:</p>
+<pre><code>https://INSTANCE/@USERNAME.rss</code></pre>
+<p>Examples:</p>
+<ul>
+  <li><code>https://mastodon.social/@Mastodon.rss</code></li>
+  <li><code>https://hachyderm.io/@nova.rss</code></li>
+</ul>
+<p>For hashtags, the common pattern is:</p>
+<pre><code>https://INSTANCE/tags/TAG.rss</code></pre>
+<p>These feeds usually include public posts from the account or tag. Replies and visibility-limited posts may behave differently depending on instance settings and post privacy.</p>
+
+<h2>Bluesky RSS feeds</h2>
+<p>Bluesky profiles also provide RSS feeds. The common pattern is:</p>
+<pre><code>https://bsky.app/profile/HANDLE/rss</code></pre>
+<p>Example:</p>
+<pre><code>https://bsky.app/profile/bsky.app/rss</code></pre>
+<p>Use the account's handle (for example <code>name.bsky.social</code> or a custom domain handle). The feed gives you recent public posts in a format RSS readers can subscribe to.</p>
+
+<h2>What works well in RSS</h2>
+<ul>
+  <li><strong>Following specific people.</strong> Great for creators, developers, journalists, or projects that post updates publicly.</li>
+  <li><strong>Tracking topics.</strong> Mastodon hashtag feeds can be useful for narrow topics or events.</li>
+  <li><strong>Low-noise monitoring.</strong> You see posts in chronological order, without algorithmic ranking.</li>
+</ul>
+
+<h2>Limitations</h2>
+<ul>
+  <li><strong>Public posts only.</strong> RSS won't include private, followers-only, or restricted content.</li>
+  <li><strong>Context is thinner.</strong> Threads, replies, reposts, and quote posts may not render as richly as in the native app.</li>
+  <li><strong>Interactions stay on the platform.</strong> RSS is for reading; replying, liking, or reposting still happens on Mastodon or Bluesky.</li>
+</ul>
+
+<h2>A calm social workflow</h2>
+<p>Create a "Social" folder in your RSS reader and add only the accounts you genuinely want to follow. Check it during a scheduled reading block instead of reacting to push notifications. This keeps social updates informative rather than addictive. If you're building a broader reading setup, <a href="/blog/build-rss-starter-pack-opml-2027/">build a personal RSS starter pack with OPML</a> to keep your subscriptions organized and portable.</p>
+    `,
+  },
+  'build-rss-starter-pack-opml-2027': {
+    schemaType: 'Article',
+    body: `
+<p><em>Build a personal RSS starter pack with OPML in 2027: choose high-signal feeds, organize folders, export your subscriptions, and keep your reading setup portable.</em></p>
+<p>An RSS starter pack is a small, intentional set of feeds that makes a new reader useful on day one. OPML is the file format that makes that pack portable. Together, they solve two common RSS problems: "I don't know what to subscribe to" and "I don't want to rebuild my feed list if I switch apps."</p>
+
+<h2>What OPML is</h2>
+<p>OPML (Outline Processor Markup Language) is an XML file format used to import and export feed subscriptions. Most RSS readers support it. An OPML file contains your feed URLs, titles, and often folder structure. If your reader can import OPML, you can move your subscriptions in minutes.</p>
+
+<h2>Step 1: Start small</h2>
+<p>A good starter pack has 10-20 feeds, not 200. Too many feeds create unread-count anxiety and make you abandon the reader. Pick sources you would actually read during a 20-minute daily block:</p>
+<ul>
+  <li><strong>3-5 core news or industry sources.</strong> Reliable, high-signal publications.</li>
+  <li><strong>3-5 deep reads.</strong> Blogs, essays, or analysis you want to read slowly.</li>
+  <li><strong>2-5 personal interests.</strong> Hobbies, local news, creators, or communities.</li>
+  <li><strong>1-3 optional feeds.</strong> YouTube channels, Reddit communities, podcasts, or GitHub releases.</li>
+</ul>
+
+<h2>Step 2: Organize by intent, not by topic alone</h2>
+<p>Folders should match how you read. Instead of dozens of tiny categories, try simple buckets like:</p>
+<ul>
+  <li><strong>Daily</strong> - short updates you scan quickly.</li>
+  <li><strong>Weekly Reads</strong> - long-form essays and analysis.</li>
+  <li><strong>Watch/Listen</strong> - YouTube and podcast feeds.</li>
+  <li><strong>Projects</strong> - GitHub releases, product updates, or niche communities.</li>
+</ul>
+
+<h2>Step 3: Export your OPML</h2>
+<p>Once your feeds are organized, export them as OPML from your current reader. The export option is usually in settings, subscriptions, or data management. Save the file somewhere safe - cloud storage, a notes folder, or a Git repository if you like versioning.</p>
+<p>If you're starting from scratch, you can also create OPML manually. A minimal example looks like this:</p>
+<pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;opml version="2.0"&gt;
+  &lt;head&gt;&lt;title&gt;My RSS Starter Pack&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;
+    &lt;outline text="Daily" title="Daily"&gt;
+      &lt;outline type="rss" text="Example Blog" title="Example Blog"
+        xmlUrl="https://example.com/feed" htmlUrl="https://example.com/" /&gt;
+    &lt;/outline&gt;
+  &lt;/body&gt;
+&lt;/opml&gt;</code></pre>
+
+<h2>Step 4: Test and prune</h2>
+<p>After importing a starter pack, use it for a week. Remove feeds you skip repeatedly. Keep feeds that you save, read fully, or genuinely look forward to. A starter pack should evolve with your interests; OPML makes it easy to back up each version.</p>
+
+<h2>Starter pack ideas</h2>
+<p>If you need inspiration, start with <a href="/blog/10-best-tech-blogs-rss/">10 Best Tech Blogs</a> or browse <a href="/sources/">Curated Feeds sources</a>. You can also combine standard blog feeds with <a href="/blog/how-to-get-youtube-channel-rss-feed/">YouTube RSS feeds</a>, <a href="/blog/how-to-get-reddit-rss-feeds/">Reddit RSS feeds</a>, and <a href="/blog/read-newsletters-via-rss-2027/">newsletter feeds</a>.</p>
+
+<p>The goal isn't to read everything. It's to build a small, portable feed list that gives you signal without noise. Once you have that, RSS becomes a habit instead of another inbox.</p>
     `,
   },
 };

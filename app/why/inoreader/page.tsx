@@ -84,7 +84,7 @@ export default function WhyInoreaderPage() {
             author: SITE.author,
             authorUrl: SITE.authorUrl,
             datePublished: '2026-10-31',
-            dateModified: '2026-10-31',
+            dateModified: '2026-11-30',
             isPartOf: '/why/',
           }),
         qaPageLd(qa, PAGE_URL),

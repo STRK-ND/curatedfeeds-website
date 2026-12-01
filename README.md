@@ -8,9 +8,10 @@
 [![Pricing](https://img.shields.io/badge/Price-100%25_Free_Forever-blue.svg)](https://curatedfeeds.web.app/why/)
 [![APK Size](https://img.shields.io/badge/APK_Size-~67_MB-orange.svg)](https://pub-2ff655291e5746ad8841a0e14a198544.r2.dev/CuratedFeeds.apk)
 [![Website](https://img.shields.io/badge/Website-curatedfeeds.web.app-brightgreen.svg)](https://curatedfeeds.web.app/)
+[![Vercel](https://img.shields.io/badge/Vercel-curatedfeeds.vercel.app-black.svg?logo=vercel&logoColor=white)](https://curatedfeeds.vercel.app/)
 [![OPML Ready](https://img.shields.io/badge/OPML-2.0_Compatible-blueviolet.svg)](https://curatedfeeds.web.app/opml/)
 
-[Official Website](https://curatedfeeds.web.app/) • [Download APK](https://pub-2ff655291e5746ad8841a0e14a198544.r2.dev/CuratedFeeds.apk) • [Uptodown Store](https://curated-feeds.en.uptodown.com/android) • [RSS Directory](https://curatedfeeds.web.app/directory/) • [OPML Bundles](https://curatedfeeds.web.app/opml/)
+[Official Website](https://curatedfeeds.web.app/) • [Vercel Mirror](https://curatedfeeds.vercel.app/) • [Download APK](https://pub-2ff655291e5746ad8841a0e14a198544.r2.dev/CuratedFeeds.apk) • [Uptodown Store](https://curated-feeds.en.uptodown.com/android) • [RSS Directory](https://curatedfeeds.web.app/directory/) • [OPML Bundles](https://curatedfeeds.web.app/opml/)
 
 </div>
 
@@ -61,7 +62,7 @@ Curated Feeds also publishes free tools and verified RSS resources for the open 
 
 ## 💻 Website Tech Stack
 
-The [curatedfeeds.web.app](https://curatedfeeds.web.app/) website is a statically exported Next.js web application:
+The website is a statically exported Next.js web application, deployed to [curatedfeeds.web.app](https://curatedfeeds.web.app/) (Firebase Hosting) and [curatedfeeds.vercel.app](https://curatedfeeds.vercel.app/) (Vercel, auto-deployed from GitHub):
 
 - **Framework:** Next.js 16 (Turbopack SSG export)
 - **UI:** React 19, TypeScript, Tailwind CSS 4, Custom Design System
