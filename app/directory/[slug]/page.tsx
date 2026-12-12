@@ -52,9 +52,15 @@ export default async function PublicationFeedPage({
     { name: pub.name, url: `/directory/${slug}/` },
   ];
 
-  const relatedPubs = PUBLICATIONS.filter(
-    (p) => p.slug !== slug && (p.category === pub.category || true)
-  ).slice(0, 6);
+  const selfIndex = PUBLICATIONS.findIndex((p) => p.slug === slug);
+  const rotated = [
+    ...PUBLICATIONS.slice(selfIndex + 1),
+    ...PUBLICATIONS.slice(0, selfIndex),
+  ];
+  const relatedPubs = [
+    ...rotated.filter((p) => p.category === pub.category),
+    ...rotated.filter((p) => p.category !== pub.category),
+  ].slice(0, 6);
 
   const steps = [
     {
@@ -185,7 +191,7 @@ export default async function PublicationFeedPage({
           ))}
         </div>
         <p className="note" style={{ marginTop: '1.5rem' }}>
-          Browse all 50 top sources in our complete{' '}
+          Browse all {PUBLICATIONS.length} top sources in our complete{' '}
           <Link href="/directory/" className="text-link">
             RSS Publication Directory
           </Link>

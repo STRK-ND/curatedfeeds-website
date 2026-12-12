@@ -209,6 +209,10 @@ export default function WhyPage() {
               <h3><Link href="/why/newsblur/" className="text-link">vs NewsBlur</Link></h3>
               <p>Unlimited device-local reading vs 64-site caps and $36/year subscriptions.</p>
             </div>
+            <div className="panel">
+              <h3><Link href="/why/tiny-tiny-rss/" className="text-link">vs Tiny Tiny RSS</Link></h3>
+              <p>Zero-upkeep device-only reading vs the freedom and chores of self-hosting.</p>
+            </div>
           </div>
         </section>
 

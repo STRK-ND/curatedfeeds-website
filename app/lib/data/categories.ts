@@ -45,7 +45,7 @@ export const CATEGORIES: CategoryHub[] = [
     keywords: ['crypto rss feeds 2027', 'bitcoin rss feed', 'ethereum research rss', 'web3 news rss', 'blockchain development feeds'],
     intro: 'Cut through token shilling and speculative noise. These high-signal crypto feeds focus on protocol architecture, cryptography, and macro trends.',
     feeds: [
-      { name: 'CoinDesk', url: 'https://www.coindesk.com/arc/outboundfeeds/rss/', cadence: 'Realtime', blurb: 'Global regulatory coverage, institutional market dynamics, and blockchain developments.' },
+      { name: 'CoinDesk', url: 'https://news.google.com/rss/search?q=site:coindesk.com&hl=en-US&gl=US&ceid=US:en', cadence: 'Realtime', blurb: 'Global regulatory coverage, institutional market dynamics, and blockchain developments.' },
       { name: 'Cointelegraph', url: 'https://cointelegraph.com/rss', cadence: 'Realtime', blurb: 'Cryptocurrency market news, policy reports, and technology deep-dives.' },
       { name: 'Vitalik Buterin’s Website', url: 'https://vitalik.eth.limo/feed.xml', cadence: 'Monthly', blurb: 'Foundational essays on Ethereum roadmap, cryptoeconomics, and decentralized governance.' },
       { name: 'Bitcoin Magazine', url: 'https://bitcoinmagazine.com/.rss/full/', cadence: 'Daily', blurb: 'Deep technical and economic analysis of Bitcoin core development and Layer 2 adoption.' },
@@ -66,7 +66,7 @@ export const CATEGORIES: CategoryHub[] = [
       { name: 'TechCrunch Startups', url: 'https://techcrunch.com/category/startups/feed/', cadence: 'Daily', blurb: 'Early-stage seed and Series A funding announcements and accelerator demo days.' },
       { name: 'Y Combinator Blog', url: 'https://www.ycombinator.com/blog/feed', cadence: 'Weekly', blurb: 'Advice on founder equity, customer development, and building high-growth tech companies.' },
       { name: 'SaaStr', url: 'https://www.saastr.com/feed/', cadence: 'Daily', blurb: 'Jason Lemkin and top SaaS leaders on scaling ARR, churn prevention, and sales leadership.' },
-      { name: 'Both Sides of the Table (Mark Suster)', url: 'https://bothsidesofthetable.com/feed', cadence: 'Monthly', blurb: 'Practical venture capital negotiations, governance, and early-stage scaling lessons.' },
+      { name: 'Both Sides of the Table (Mark Suster)', url: 'https://news.google.com/rss/search?q=site:bothsidesofthetable.com&hl=en-US&gl=US&ceid=US:en', cadence: 'Monthly', blurb: 'Practical venture capital negotiations, governance, and early-stage scaling lessons.' },
       { name: 'Andrew Chen', url: 'https://andrewchen.com/feed/', cadence: 'Bi-weekly', blurb: 'Marketplaces, viral loops, network effects, and metrics-driven growth strategy.' }
     ],
     faqs: [
@@ -81,10 +81,10 @@ export const CATEGORIES: CategoryHub[] = [
     keywords: ['indie hacker rss feeds 2027', 'bootstrapped saas rss', 'micro saas blog rss', 'solopreneur reading feeds', 'indie founder blogs'],
     intro: 'Real revenue numbers, lean marketing experiments, and solo founder journeys from builders who run profitable software businesses.',
     feeds: [
-      { name: 'Indie Hackers Articles', url: 'https://www.indiehackers.com/feed', cadence: 'Daily', blurb: 'Interviews with bootstrapped founders detailing transparent MRR milestones and marketing wins.' },
+      { name: 'Indie Hackers Articles', url: 'https://news.google.com/rss/search?q=site:indiehackers.com&hl=en-US&gl=US&ceid=US:en', cadence: 'Daily', blurb: 'Interviews with bootstrapped founders detailing transparent MRR milestones and marketing wins.' },
       { name: 'Pieter Levels (levels.io)', url: 'https://levels.io/rss/', cadence: 'Monthly', blurb: 'Unfiltered building in public, nomadic entrepreneurship, and launching AI products.' },
-      { name: 'Rob Walling (Startups For the Rest of Us)', url: 'https://robwalling.com/feed/', cadence: 'Bi-weekly', blurb: 'Pragmatic bootstrapping advice, SaaS pricing models, and TinySeed insights.' },
-      { name: 'Balsamiq - Life of a Software Company', url: 'https://balsamiq.com/company/feed/', cadence: 'Monthly', blurb: 'Peldi on running a calm, profitable, multi-million dollar software company with no VC.' }
+      { name: 'Rob Walling (Startups For the Rest of Us)', url: 'https://news.google.com/rss/search?q=site:robwalling.com&hl=en-US&gl=US&ceid=US:en', cadence: 'Bi-weekly', blurb: 'Pragmatic bootstrapping advice, SaaS pricing models, and TinySeed insights.' },
+      { name: 'Balsamiq - Life of a Software Company', url: 'https://news.google.com/rss/search?q=site:balsamiq.com&hl=en-US&gl=US&ceid=US:en', cadence: 'Monthly', blurb: 'Peldi on running a calm, profitable, multi-million dollar software company with no VC.' }
     ],
     faqs: [
       { q: 'How does RSS benefit solopreneurs?', a: 'It shields your attention. You absorb actionable marketing and tech lessons on your own schedule instead of being distracted by algorithmic timelines.' }
@@ -119,7 +119,7 @@ export const CATEGORIES: CategoryHub[] = [
       { name: 'Phoronix', url: 'https://www.phoronix.com/phoronix-rss.php', cadence: 'Daily', blurb: 'Authoritative hardware benchmarks, graphics drivers, and Linux kernel release notes.' },
       { name: 'LWN.net', url: 'https://lwn.net/headlines/rss', cadence: 'Weekly', blurb: 'The premier technical journal covering the Linux kernel and developer community.' },
       { name: 'OMG! Ubuntu!', url: 'https://www.omgubuntu.co.uk/feed', cadence: 'Daily', blurb: 'Ubuntu distribution releases, GNOME desktop improvements, and Linux app reviews.' },
-      { name: 'Ars Technica Open Source', url: 'https://feeds.arstechnica.com/arstechnica/open-source', cadence: 'Weekly', blurb: 'Open-source licensing controversies, foundation governance, and system software.' }
+      { name: 'Ars Technica', url: 'https://feeds.arstechnica.com/arstechnica/index', cadence: 'Daily', blurb: 'Breaking technology coverage, including open-source licensing controversies and system software.' }
     ],
     faqs: [
       { q: 'Can I track distribution releases in Curated Feeds?', a: 'Yes! Curated Feeds parses changelog and announcement feeds directly with zero telemetry.' }
@@ -146,7 +146,7 @@ export const CATEGORIES: CategoryHub[] = [
   {
     slug: 'gaming',
     name: 'Gaming & Game Dev',
-    title: 'Best Video Game News & Game Dev RSS Feeds for 2027',
+    title: 'Best Gaming RSS Feeds: Video Game News & Game Dev (2027)',
     description: 'Game engine advancements, industry reporting, independent game critiques, and studio post-mortems for 2027.',
     keywords: ['gaming rss feeds 2027', 'game dev rss feeds', 'polygon rss feed', 'ign rss', 'kotaku rss feed', 'gamedev blogs'],
     intro: 'Comprehensive video game coverage without sponsored clickbait: independent reviews, game engine technical breakdowns, and studio news.',
@@ -205,7 +205,7 @@ export const CATEGORIES: CategoryHub[] = [
       { name: 'Calculated Risk', url: 'https://calculatedrisk.substack.com/feed', cadence: 'Daily', blurb: 'Bill McBride delivers the best empirical housing and macro economic data in the world.' },
       { name: 'A Wealth of Common Sense', url: 'https://awealthofcommonsense.com/feed/', cadence: 'Weekly', blurb: 'Ben Carlson explains market cycles, asset allocation, and behavioral finance.' },
       { name: 'The Big Picture by Barry Ritholtz', url: 'https://ritholtz.com/feed/', cadence: 'Daily', blurb: 'Behavioral economics, quantitative markets, and macro commentary.' },
-      { name: 'Morningstar Insights', url: 'https://www.morningstar.com/rss', cadence: 'Daily', blurb: 'Independent fund ratings, equity valuations, and retirement planning strategies.' }
+      { name: 'Morningstar Insights', url: 'https://news.google.com/rss/search?q=site:morningstar.com&hl=en-US&gl=US&ceid=US:en', cadence: 'Daily', blurb: 'Independent fund ratings, equity valuations, and retirement planning strategies.' }
     ],
     faqs: [
       { q: 'Can I track financial RSS feeds on mobile without paywalls?', a: 'Curated Feeds lets you read open market analysis and RSS commentary with zero ads and complete privacy.' }

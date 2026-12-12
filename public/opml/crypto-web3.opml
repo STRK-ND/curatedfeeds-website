@@ -7,7 +7,7 @@
   </head>
   <body>
     <outline text="Crypto &amp; Web3" title="Crypto &amp; Web3">
-      <outline type="rss" text="CoinDesk" title="CoinDesk" xmlUrl="https://www.coindesk.com/arc/outboundfeeds/rss/" description="Global regulatory coverage, institutional market dynamics, and blockchain developments." />
+      <outline type="rss" text="CoinDesk" title="CoinDesk" xmlUrl="https://news.google.com/rss/search?q=site:coindesk.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Global regulatory coverage, institutional market dynamics, and blockchain developments." />
       <outline type="rss" text="Cointelegraph" title="Cointelegraph" xmlUrl="https://cointelegraph.com/rss" description="Cryptocurrency market news, policy reports, and technology deep-dives." />
       <outline type="rss" text="Vitalik Buterin’s Website" title="Vitalik Buterin’s Website" xmlUrl="https://vitalik.eth.limo/feed.xml" description="Foundational essays on Ethereum roadmap, cryptoeconomics, and decentralized governance." />
       <outline type="rss" text="Bitcoin Magazine" title="Bitcoin Magazine" xmlUrl="https://bitcoinmagazine.com/.rss/full/" description="Deep technical and economic analysis of Bitcoin core development and Layer 2 adoption." />

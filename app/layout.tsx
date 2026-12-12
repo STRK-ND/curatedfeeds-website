@@ -11,7 +11,7 @@ import GsapMotion from './components/GsapMotion';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name}, Free Privacy-First RSS Reader for Android`,
+    default: `Free RSS Reader for Android — No Ads, No Account | ${SITE.name}`,
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,

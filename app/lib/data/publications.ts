@@ -106,20 +106,20 @@ export const PUBLICATIONS: Publication[] = [
     name: 'Reuters',
     domain: 'reuters.com',
     category: 'World & Markets',
-    feedUrl: 'https://www.reutersagency.com/feed/?best-topics=business-finance&post_type=best',
+    feedUrl: 'https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en',
     description: 'Reuters RSS feed URLs for 2027: objective financial markets data, geopolitical dispatches, and breaking wire news.',
     summary: 'Reuters is the trusted backbone of global financial journalism and factual wire news.',
-    faqs: [{ q: 'Why read Reuters on RSS?', a: 'Wire feeds deliver raw facts minutes before mainstream publications editorialize them.' }]
+    faqs: [{ q: 'Why read Reuters on RSS?', a: 'Wire feeds deliver raw facts fast. Reuters retired its public agency endpoint, so the reliable route is the Google News site feed above, filtered to reuters.com.' }]
   },
   {
     slug: 'associated-press',
     name: 'Associated Press',
     domain: 'apnews.com',
     category: 'World News',
-    feedUrl: 'https://apnews.com/feed',
+    feedUrl: 'https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en',
     description: 'AP News RSS feed for 2027: fast, non-partisan breaking news from investigative reporters worldwide.',
     summary: 'The Associated Press produces essential investigative wire news used by thousands of global publications.',
-    faqs: [{ q: 'Is AP News free on RSS?', a: 'Yes. The AP maintains syndication feeds for world, national, and political news.' }]
+    faqs: [{ q: 'Is AP News free on RSS?', a: 'AP shut its public RSS endpoint. The working route is the Google News site feed above, which syndicates everything AP publishes at apnews.com.' }]
   },
   {
     slug: 'the-guardian',
@@ -279,10 +279,10 @@ export const PUBLICATIONS: Publication[] = [
     name: 'National Geographic',
     domain: 'nationalgeographic.com',
     category: 'Nature & Science',
-    feedUrl: 'https://www.nationalgeographic.com/pages/topic/latest-stories/rss',
+    feedUrl: 'https://news.google.com/rss/search?q=site:nationalgeographic.com&hl=en-US&gl=US&ceid=US:en',
     description: 'National Geographic RSS feed for 2027: wildlife photography, archaeology discoveries, and earth exploration.',
     summary: 'National Geographic chronicles natural history, human cultures, and conservation.',
-    faqs: [{ q: 'Are photographs included in the feed?', a: 'Yes. Editorial photography is attached via standard RSS enclosure tags.' }]
+    faqs: [{ q: 'Does National Geographic still publish RSS?', a: 'Its own feed endpoints were retired. The Google News site feed above syndicates the latest NatGeo stories; photography links back to the article pages.' }]
   },
   {
     slug: 'nasa',
@@ -543,6 +543,71 @@ export const PUBLICATIONS: Publication[] = [
     description: 'Lifehacker RSS feed for 2027: software tips, DIY life hacks, personal finance, and tech setups.',
     summary: 'Lifehacker shares clever software tweaks, food hacks, and productivity techniques.',
     faqs: [{ q: 'Can I read Lifehacker tips offline in Curated Feeds?', a: 'Yes! Articles cache locally on first read on your phone.' }]
+  },
+  {
+    slug: 'cnn',
+    name: 'CNN',
+    domain: 'cnn.com',
+    category: 'Breaking News',
+    feedUrl: 'https://rss.cnn.com/rss/cnn_topstories.rss',
+    description: 'CNN RSS feed URLs for 2027: top stories, world news, politics, and business headlines without autoplay video or an account.',
+    summary: 'CNN syndicates its top stories, world, politics, and business desks as plain RSS — the fastest way to track breaking headlines.',
+    faqs: [
+      { q: 'What is the CNN RSS feed URL?', a: 'The legacy endpoint is https://rss.cnn.com/rss/cnn_topstories.rss — it is not officially documented by CNN and availability varies, so test it with the feed finder before relying on it.' },
+      { q: 'Do CNN feeds include video stories?', a: 'Yes. Items link to the story page, so video reports open in your browser instead of autoplaying in a timeline.' }
+    ]
+  },
+  {
+    slug: 'espn',
+    name: 'ESPN',
+    domain: 'espn.com',
+    category: 'Sports',
+    feedUrl: 'https://www.espn.com/espn/rss/news',
+    description: 'ESPN RSS feed URLs for 2027: top news plus per-league feeds for NFL, NBA, MLB, and soccer. Follow scores and stories without the app.',
+    summary: 'ESPN publishes a top-news feed and per-league feeds, so your reader can follow just the sports you care about.',
+    faqs: [
+      { q: 'Can I follow a single league via ESPN RSS?', a: 'Yes — league feeds follow the pattern espn.com/espn/rss/[league]/news for NFL, NBA, MLB, soccer, and more.' },
+      { q: 'Do ESPN feeds include live scores?', a: 'Feeds carry headlines and links; game scores live on the linked story and scoreboard pages, which update in real time.' }
+    ]
+  },
+  {
+    slug: 'fox-news',
+    name: 'Fox News',
+    domain: 'foxnews.com',
+    category: 'Breaking News',
+    feedUrl: 'https://feeds.foxnews.com/foxnews/latest',
+    description: 'Fox News RSS feed URLs for 2027: latest headlines plus politics, world, and opinion desks. Follow the coverage without autoplay video or popups.',
+    summary: 'Fox News serves its latest headlines and section desks over RSS, readable in any app without notifications.',
+    faqs: [
+      { q: 'Does Fox News have section RSS feeds?', a: 'Yes. Section feeds follow the pattern feeds.foxnews.com/foxnews/[section] — politics, world, science, and entertainment among them.' },
+      { q: 'Do Fox News feeds include opinion pieces?', a: 'Yes. The latest feed mixes desks; subscribe to a single section feed if you want one desk only.' }
+    ]
+  },
+  {
+    slug: 'abc-news',
+    name: 'ABC News',
+    domain: 'abcnews.go.com',
+    category: 'Breaking News',
+    feedUrl: 'https://abcnews.go.com/abcnews/topstories',
+    description: 'ABC News RSS feed URL for 2027: top stories, world, and politics headlines in any reader — no app, no login, no ads.',
+    summary: 'ABC News publishes its top stories desk as RSS, with additional topic desks on the same path pattern.',
+    faqs: [
+      { q: 'Does ABC News have more feeds than top stories?', a: 'Yes — swap the desk name on the same abcnews.go.com/abcnews/ path (international, politics, technology, and others).' },
+      { q: 'Do ABC News feeds work in any RSS reader?', a: 'Yes. The endpoint is a standard XML feed; paste it into Curated Feeds, Feedly, Inoreader, or any reader you like.' }
+    ]
+  },
+  {
+    slug: 'npr',
+    name: 'NPR',
+    domain: 'npr.org',
+    category: 'News & Culture',
+    feedUrl: 'https://feeds.npr.org/1001/rss.xml',
+    description: 'NPR RSS feed URLs for 2027: the national news desk plus topic feeds and every NPR podcast. Follow public radio in any reader.',
+    summary: 'NPR syndicates its national news desk and every topic show as RSS — one of the friendliest publishers for feed readers.',
+    faqs: [
+      { q: 'Can I follow a specific NPR topic or show?', a: 'Yes. Every topic desk and podcast has its own feed ID — replace 1001 in the URL with the ID shown on the topic page.' },
+      { q: 'Do NPR podcast feeds include full episodes?', a: 'Yes. NPR podcast feeds are full enclosures, so episodes download straight into your reader.' }
+    ]
   }
 ];
 

@@ -6,6 +6,7 @@
  * the two can never disagree the way hand-set read times did.
  */
 import { APK_MB, SITE } from '../site';
+import { PUBLICATIONS } from '../data/publications';
 
 export type QA = { q: string; a: string };
 
@@ -544,7 +545,7 @@ ${qaHtml(BEST_READERS_QA)}
 <p>Getting started takes less than five minutes:</p>
 <ol>
 <li>Download a privacy-first reader like Curated Feeds on Android.</li>
-<li>Import a pre-built starter collection from our <a href="/opml/">Curated OPML Directory</a> or browse our list of the <a href="/directory/">50 Best Publication Feeds</a>.</li>
+<li>Import a pre-built starter collection from our <a href="/opml/">Curated OPML Directory</a> or browse our list of the <a href="/directory/">${PUBLICATIONS.length} Best Publication Feeds</a>.</li>
 <li>Set a firm reading block: triage your queue for five minutes in the morning, read your saved queue offline during commutes, and close the app when you are done.</li>
 </ol>
 <p>Reading the internet can be calm, intentional, and deeply informative again. RSS is the tool that makes it possible.</p>
@@ -752,6 +753,60 @@ ${qaHtml(BEST_READERS_QA)}
 <p>If you need inspiration, start with <a href="/blog/10-best-tech-blogs-rss/">10 Best Tech Blogs</a> or browse <a href="/sources/">Curated Feeds sources</a>. You can also combine standard blog feeds with <a href="/blog/how-to-get-youtube-channel-rss-feed/">YouTube RSS feeds</a>, <a href="/blog/how-to-get-reddit-rss-feeds/">Reddit RSS feeds</a>, and <a href="/blog/read-newsletters-via-rss-2027/">newsletter feeds</a>.</p>
 
 <p>The goal isn't to read everything. It's to build a small, portable feed list that gives you signal without noise. Once you have that, RSS becomes a habit instead of another inbox.</p>
+    `,
+  },
+  'feedzy-rss-feeds-wordpress-guide': {
+    qa: [
+      {
+        q: 'What is Feedzy RSS Feeds?',
+        a: 'A WordPress plugin by Themeisle that imports RSS and Atom feeds into your site — either displayed as curated lists, or turned into post drafts on paid plans.',
+      },
+      {
+        q: 'Is Feedzy free?',
+        a: 'There is a functional free version for displaying a limited number of feed items; importing feeds as posts, keyword filters, and full-text extraction are paid features. Check the plugin page for current limits.',
+      },
+      {
+        q: 'Feedzy vs WP RSS Aggregator — which should I use?',
+        a: 'Both are established importers with the same core job. Test both free versions on a staging site with your real feed URLs; differences in item formatting and performance with large feeds decide it, not feature lists.',
+      },
+      {
+        q: 'Do I need Feedzy just to read RSS feeds?',
+        a: 'No. Reading needs only a feed reader — see the best RSS readers of 2027, or install Curated Feeds on Android and paste feed URLs directly.',
+      },
+    ],
+    body: `
+<p><em>Feedzy is one of the most-installed RSS plugins for WordPress. This guide covers what it actually does in 2027, where the free plan stops, and the cases where a plain RSS reader is the better tool.</em></p>
+
+<h2>What is Feedzy?</h2>
+<p>Feedzy RSS Feeds is a WordPress plugin by Themeisle that imports RSS and Atom feeds into your WordPress site. Instead of a feed you read, Feedzy is a feed you publish with: it pulls items from feed URLs you choose and turns them into WordPress content — a blog roundup, a curated news section, or automated post drafts your editors review. Searches for &ldquo;feedzy&rdquo; and &ldquo;feedzy rss feeds&rdquo; are almost always people evaluating it for exactly that job.</p>
+<p>It sits in the same category as WP RSS Aggregator, the other long-established importer plugin. Both do the same core job; they differ in interface, add-on pricing, and how they handle full-text extraction and duplicate filtering. If you are choosing between them, install both free versions on a staging site and test them with your real feed URLs — the differences that matter (item formatting, performance on large feeds, support quality) only show up with your own data.</p>
+
+<h2>What Feedzy does well</h2>
+<ul>
+<li><strong>Automated roundups.</strong> Collect headlines from a dozen sources into a weekly &ldquo;best of&rdquo; post without copy-pasting links.</li>
+<li><strong>Import to posts.</strong> On paid tiers, imported items become full WordPress posts you can draft, filter by keyword, and schedule.</li>
+<li><strong>WooCommerce and affiliate hooks.</strong> Paid add-ons map feed fields onto products and affiliate links.</li>
+</ul>
+
+<h2>Where the free plan stops</h2>
+<p>The free version of Feedzy handles a modest number of feeds and items and displays them via a block or shortcode. The limits people most often search for — feed counts, import frequency, full-text extraction, removing Feedzy branding — live behind the paid plans, and the exact numbers change with releases, so check the plugin&rsquo;s own pricing page rather than a year-old listicle. The same advice applies to WP RSS Aggregator: both gate the features most sites eventually want.</p>
+
+<h2>How to set up Feedzy in WordPress</h2>
+<ul>
+<li><strong>Install the plugin.</strong> Plugins &gt; Add New, search &ldquo;Feedzy RSS Feeds&rdquo;, install and activate.</li>
+<li><strong>Get clean feed URLs.</strong> Feedzy needs a valid RSS or Atom URL. If a site&rsquo;s feed isn&rsquo;t obvious, use the <a href="/tools/find-feed/">RSS feed finder</a> or the platform guides for <a href="/tools/find-feed/youtube/">YouTube</a>, <a href="/tools/find-feed/reddit/">Reddit</a>, and <a href="/tools/find-feed/wordpress/">WordPress itself</a>.</li>
+<li><strong>Add the feed and place the block.</strong> Paste the URL, choose how many items to show, and insert the block on a roundup page or in a widget area.</li>
+<li><strong>Set import rules (paid).</strong> On paid tiers, configure import frequency, keyword filters, and whether items become drafts or published posts.</li>
+</ul>
+
+<h2>When you don&rsquo;t need Feedzy at all</h2>
+<p>Most people searching for Feedzy don&rsquo;t actually want a WordPress pipeline — they want to follow websites without visiting them. If that&rsquo;s you, an RSS reader does the job with no server, no plugin updates, and no import limits. <a href="/what-is-rss/">RSS</a> is a plain file a site publishes; a reader subscribes to it directly.</p>
+<ul>
+<li>Reading on Android: <a href="/best/rss-readers/">the best RSS readers of 2027</a>, or Curated Feeds itself — free, offline, no account.</li>
+<li>Reading other people&rsquo;s sites: <a href="/directory/">the publication directory</a> has verified feed URLs for ${PUBLICATIONS.length} outlets, and <a href="/sources/">curated topic feeds</a> bundle them by subject.</li>
+<li>Backing up or moving subscriptions: grab an <a href="/opml/">OPML bundle</a> and import it anywhere.</li>
+</ul>
+<p>Reserve Feedzy for the case it&rsquo;s built for: publishing feeds into WordPress. For everything else, the feed is already the product.</p>
     `,
   },
 };

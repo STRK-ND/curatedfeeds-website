@@ -12,6 +12,9 @@ const CHANGELOG_REVISED = new Date('2026-10-30T00:00:00Z');
 
 const STATIC_PATHS = [
   '/',
+  '/what-is-rss/',
+  '/best/rss-readers/',
+  '/tools/rss-generator/',
   '/tools/find-feed/',
   '/directory/',
   '/opml/',
@@ -29,6 +32,8 @@ const STATIC_PATHS = [
   '/why/feedflow/',
   '/why/read-you/',
   '/why/newsblur/',
+  '/why/tiny-tiny-rss/',
+  '/tools/rss-validator/',
   '/use-cases/',
   '/press/',
 ];

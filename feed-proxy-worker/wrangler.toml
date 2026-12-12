@@ -1,0 +1,6 @@
+name = "feed-proxy"
+main = "src/index.js"
+compatibility_date = "2025-03-01"
+
+# CORS proxy for the site's own feed tools (feed finder + RSS validator).
+# Origin-restricted to curatedfeeds.web.app so it is not an open proxy.

@@ -34,8 +34,14 @@ function normalizeOrigin(input: string): string | null {
 }
 
 /** Fetch text through a proxy chain; returns null if all fail. */
-async function fetchViaProxy(url: string): Promise<string | null> {
+export async function fetchViaProxy(url: string): Promise<string | null> {
+  // The self-hosted feed-proxy worker (feed-proxy-worker/) is the primary
+  // route once deployed; the public proxies below are dead last resorts.
+  const FEED_PROXY_WORKER = '';
   const proxies = [
+    ...(FEED_PROXY_WORKER
+      ? [(u: string) => `${FEED_PROXY_WORKER}?url=${encodeURIComponent(u)}`]
+      : []),
     (u: string) => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
     (u: string) => `https://corsproxy.io/?url=${encodeURIComponent(u)}`,
   ];

@@ -315,9 +315,9 @@ const POST_META: PostMeta[] = [
   },
   {
     slug: 'read-newsletters-via-rss-2027',
-    title: 'How to Read Email Newsletters via RSS in 2027 (Substack, Beehiiv, & Ghost)',
+    title: 'Newsletter RSS Feeds: Read Any Newsletter via RSS in 2027 (Substack, Beehiiv & Ghost)',
     description:
-      'Reclaim your email inbox in 2027 by extracting clean RSS feeds from Substack, Beehiiv, Ghost, Medium, and Buttondown. Read long-form essays with zero email clutter.',
+      'Turn any email newsletter into an RSS feed in 2027. Extract feed URLs from Substack, Beehiiv, Ghost, Medium, and Buttondown — read newsletters in your reader, not your inbox.',
     excerpt:
       'Free your email inbox: step-by-step extraction guide to read Substack, Beehiiv, Ghost, and Medium newsletters in your RSS reader without inbox clutter.',
     datePublished: '2026-11-22',
@@ -325,14 +325,18 @@ const POST_META: PostMeta[] = [
     category: 'How-to',
     tags: ['RSS', 'How-to', 'Newsletters', 'Substack', 'Beehiiv', '2027'],
     keywords: [
+      'newsletter feed',
+      'newsletter rss feed',
+      'rss to newsletter',
+      'rss newsletter',
+      'newsletter rss',
       'read newsletters in RSS 2027',
       'beehiiv rss feed url',
       'ghost newsletter rss 2027',
       'substack rss feeds',
       'read newsletters without email inbox',
-      'inbox zero with RSS reader',
       'how to follow newsletters in feed reader',
-      'newsletter to rss guide',
+      'newsletter to rss feed',
     ],
   },
   {
@@ -421,6 +425,29 @@ const POST_META: PostMeta[] = [
       'rss feed organization',
       'personal rss setup',
       'portable rss subscriptions',
+    ],
+  },
+  {
+    slug: 'feedzy-rss-feeds-wordpress-guide',
+    title: 'Feedzy RSS Feeds: The WordPress Plugin Guide (2027)',
+    description:
+      'Feedzy RSS Feeds is the WordPress plugin that imports RSS feeds into your posts. How it works in 2027, where the free plan stops, and when a plain RSS reader is the better tool.',
+    excerpt:
+      'What Feedzy actually does, where the free plan stops, and when an RSS reader beats a WordPress import pipeline.',
+    datePublished: '2026-12-13',
+    dateModified: '2026-12-13',
+    category: 'How-to',
+    tags: ['RSS', 'WordPress', 'Feedzy', 'How-to', '2027'],
+    keywords: [
+      'feedzy',
+      'feedzy rss',
+      'feedzy rss feeds',
+      'feedzy wordpress plugin',
+      'feedzy rss aggregator',
+      'wp rss aggregator',
+      'wp rss feed plugin',
+      'wordpress rss feed plugin',
+      'feedzy alternative',
     ],
   },
 ];

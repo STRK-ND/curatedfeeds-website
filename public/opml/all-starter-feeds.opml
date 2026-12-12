@@ -15,7 +15,7 @@
       <outline type="rss" text="Troy Hunt (Have I Been Pwned)" title="Troy Hunt (Have I Been Pwned)" xmlUrl="https://www.troyhunt.com/rss/" description="Data breach analyses and security hygiene from the creator of HIBP." />
     </outline>
     <outline text="Crypto &amp; Web3" title="Crypto &amp; Web3">
-      <outline type="rss" text="CoinDesk" title="CoinDesk" xmlUrl="https://www.coindesk.com/arc/outboundfeeds/rss/" description="Global regulatory coverage, institutional market dynamics, and blockchain developments." />
+      <outline type="rss" text="CoinDesk" title="CoinDesk" xmlUrl="https://news.google.com/rss/search?q=site:coindesk.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Global regulatory coverage, institutional market dynamics, and blockchain developments." />
       <outline type="rss" text="Cointelegraph" title="Cointelegraph" xmlUrl="https://cointelegraph.com/rss" description="Cryptocurrency market news, policy reports, and technology deep-dives." />
       <outline type="rss" text="Vitalik Buterin’s Website" title="Vitalik Buterin’s Website" xmlUrl="https://vitalik.eth.limo/feed.xml" description="Foundational essays on Ethereum roadmap, cryptoeconomics, and decentralized governance." />
       <outline type="rss" text="Bitcoin Magazine" title="Bitcoin Magazine" xmlUrl="https://bitcoinmagazine.com/.rss/full/" description="Deep technical and economic analysis of Bitcoin core development and Layer 2 adoption." />
@@ -25,14 +25,14 @@
       <outline type="rss" text="TechCrunch Startups" title="TechCrunch Startups" xmlUrl="https://techcrunch.com/category/startups/feed/" description="Early-stage seed and Series A funding announcements and accelerator demo days." />
       <outline type="rss" text="Y Combinator Blog" title="Y Combinator Blog" xmlUrl="https://www.ycombinator.com/blog/feed" description="Advice on founder equity, customer development, and building high-growth tech companies." />
       <outline type="rss" text="SaaStr" title="SaaStr" xmlUrl="https://www.saastr.com/feed/" description="Jason Lemkin and top SaaS leaders on scaling ARR, churn prevention, and sales leadership." />
-      <outline type="rss" text="Both Sides of the Table (Mark Suster)" title="Both Sides of the Table (Mark Suster)" xmlUrl="https://bothsidesofthetable.com/feed" description="Practical venture capital negotiations, governance, and early-stage scaling lessons." />
+      <outline type="rss" text="Both Sides of the Table (Mark Suster)" title="Both Sides of the Table (Mark Suster)" xmlUrl="https://news.google.com/rss/search?q=site:bothsidesofthetable.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Practical venture capital negotiations, governance, and early-stage scaling lessons." />
       <outline type="rss" text="Andrew Chen" title="Andrew Chen" xmlUrl="https://andrewchen.com/feed/" description="Marketplaces, viral loops, network effects, and metrics-driven growth strategy." />
     </outline>
     <outline text="Indie Hackers" title="Indie Hackers">
-      <outline type="rss" text="Indie Hackers Articles" title="Indie Hackers Articles" xmlUrl="https://www.indiehackers.com/feed" description="Interviews with bootstrapped founders detailing transparent MRR milestones and marketing wins." />
+      <outline type="rss" text="Indie Hackers Articles" title="Indie Hackers Articles" xmlUrl="https://news.google.com/rss/search?q=site:indiehackers.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Interviews with bootstrapped founders detailing transparent MRR milestones and marketing wins." />
       <outline type="rss" text="Pieter Levels (levels.io)" title="Pieter Levels (levels.io)" xmlUrl="https://levels.io/rss/" description="Unfiltered building in public, nomadic entrepreneurship, and launching AI products." />
-      <outline type="rss" text="Rob Walling (Startups For the Rest of Us)" title="Rob Walling (Startups For the Rest of Us)" xmlUrl="https://robwalling.com/feed/" description="Pragmatic bootstrapping advice, SaaS pricing models, and TinySeed insights." />
-      <outline type="rss" text="Balsamiq - Life of a Software Company" title="Balsamiq - Life of a Software Company" xmlUrl="https://balsamiq.com/company/feed/" description="Peldi on running a calm, profitable, multi-million dollar software company with no VC." />
+      <outline type="rss" text="Rob Walling (Startups For the Rest of Us)" title="Rob Walling (Startups For the Rest of Us)" xmlUrl="https://news.google.com/rss/search?q=site:robwalling.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Pragmatic bootstrapping advice, SaaS pricing models, and TinySeed insights." />
+      <outline type="rss" text="Balsamiq - Life of a Software Company" title="Balsamiq - Life of a Software Company" xmlUrl="https://news.google.com/rss/search?q=site:balsamiq.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Peldi on running a calm, profitable, multi-million dollar software company with no VC." />
     </outline>
     <outline text="UX &amp; Product Design" title="UX &amp; Product Design">
       <outline type="rss" text="Smashing Magazine" title="Smashing Magazine" xmlUrl="https://www.smashingmagazine.com/feed/" description="Web design, CSS architecture, accessibility compliance, and user testing." />
@@ -45,7 +45,7 @@
       <outline type="rss" text="Phoronix" title="Phoronix" xmlUrl="https://www.phoronix.com/phoronix-rss.php" description="Authoritative hardware benchmarks, graphics drivers, and Linux kernel release notes." />
       <outline type="rss" text="LWN.net" title="LWN.net" xmlUrl="https://lwn.net/headlines/rss" description="The premier technical journal covering the Linux kernel and developer community." />
       <outline type="rss" text="OMG! Ubuntu!" title="OMG! Ubuntu!" xmlUrl="https://www.omgubuntu.co.uk/feed" description="Ubuntu distribution releases, GNOME desktop improvements, and Linux app reviews." />
-      <outline type="rss" text="Ars Technica Open Source" title="Ars Technica Open Source" xmlUrl="https://feeds.arstechnica.com/arstechnica/open-source" description="Open-source licensing controversies, foundation governance, and system software." />
+      <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/index" description="Breaking technology coverage, including open-source licensing controversies and system software." />
     </outline>
     <outline text="Apple &amp; iOS" title="Apple &amp; iOS">
       <outline type="rss" text="Daring Fireball by John Gruber" title="Daring Fireball by John Gruber" xmlUrl="https://daringfireball.net/feeds/main" description="The gold standard of Apple commentary, hardware nuance, and web culture." />
@@ -76,7 +76,7 @@
       <outline type="rss" text="Calculated Risk" title="Calculated Risk" xmlUrl="https://calculatedrisk.substack.com/feed" description="Bill McBride delivers the best empirical housing and macro economic data in the world." />
       <outline type="rss" text="A Wealth of Common Sense" title="A Wealth of Common Sense" xmlUrl="https://awealthofcommonsense.com/feed/" description="Ben Carlson explains market cycles, asset allocation, and behavioral finance." />
       <outline type="rss" text="The Big Picture by Barry Ritholtz" title="The Big Picture by Barry Ritholtz" xmlUrl="https://ritholtz.com/feed/" description="Behavioral economics, quantitative markets, and macro commentary." />
-      <outline type="rss" text="Morningstar Insights" title="Morningstar Insights" xmlUrl="https://www.morningstar.com/rss" description="Independent fund ratings, equity valuations, and retirement planning strategies." />
+      <outline type="rss" text="Morningstar Insights" title="Morningstar Insights" xmlUrl="https://news.google.com/rss/search?q=site:morningstar.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" description="Independent fund ratings, equity valuations, and retirement planning strategies." />
     </outline>
     <outline text="Productivity &amp; PKM" title="Productivity &amp; PKM">
       <outline type="rss" text="Cal Newport’s Study Hacks Blog" title="Cal Newport’s Study Hacks Blog" xmlUrl="https://calnewport.com/feed/" description="Deep work philosophy, digital minimalism, and engineering a distraction-free professional life." />

@@ -13,13 +13,16 @@ const CRUMBS = [
 
 export const metadata = pageMetadata({
   path: '/sources/',
-  title: 'Starter Feeds for Your First Week',
+  title: 'Best RSS Feeds: Curated Starter & Topic Feeds (2027)',
   description:
-    'The highest-signal RSS feeds to add on day one: technology, business, world, and science sources with copy-paste ready URLs for Curated Feeds on Android.',
+    'The best RSS feeds to follow in 2027: verified, copy-paste ready URLs across technology, business, world, and science — curated topic feeds for your first week in any reader.',
   keywords: [
     'best RSS feeds',
+    'best RSS feeds 2027',
+    'top RSS feeds',
+    'popular RSS feeds',
     'starter RSS feeds',
-    'RSS feed list 2026',
+    'RSS feed list 2027',
     'top technology RSS feeds',
     'business RSS feeds',
     'science RSS feeds',
@@ -27,7 +30,7 @@ export const metadata = pageMetadata({
     'RSS feed directory',
     'feeds to subscribe to',
   ],
-  socialTitle: 'Starter Feeds for Your First Week | Curated Feeds',
+  socialTitle: 'Best RSS Feeds: Curated Starter & Topic Feeds (2027) | Curated Feeds',
   socialDescription:
     'A curated starter-feed directory: verified RSS URLs across technology, business, world, and science.',
 });
@@ -207,7 +210,7 @@ export default function SourcesPage() {
   return (
     <PageShell crumbs={CRUMBS} mainClass="sources-page" data={faqPageLd(faqs, pageUrl('/sources/'))}>
         <section className="page-hero">
-          <h1>Starter feeds for your first week</h1>
+          <h1>The best RSS feeds for your first week</h1>
           <p className="page-lede">
             These are the sources the founder reads daily. Every URL below was fetched and parsed as
             RSS, Atom or RDF in November 2026, and each one is copy-paste ready for Curated Feeds, so

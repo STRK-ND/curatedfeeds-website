@@ -68,7 +68,7 @@ for (const [catName, pubs] of Object.entries(pubsByCategory)) {
 
 await writeFile(
   path.join(opmlDir, 'all-50-publications.opml'),
-  buildOpml('Curated Feeds - 50 Best Global Publications (2027)', allPubsXml),
+  buildOpml(`Curated Feeds - ${PUBLICATIONS.length} Best Global Publications (2027)`, allPubsXml),
   'utf8'
 );
 

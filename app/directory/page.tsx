@@ -8,9 +8,9 @@ import { PUBLICATIONS } from '../lib/data/publications';
 
 const PATH = '/directory/';
 const PAGE_URL = pageUrl(PATH);
-const TITLE = 'RSS Feed Directory: 50 Best Publications & News Sites (2027)';
+const TITLE = `RSS Feed Directory: ${PUBLICATIONS.length} Best Publications & News Sites (2027)`;
 const DESCRIPTION =
-  'Verified, official RSS feed URLs for 50 leading publications across tech, global news, business, science, and culture in 2027. Copy URLs directly into your reader.';
+  `Verified, official RSS feed URLs for ${PUBLICATIONS.length} leading publications across tech, global news, business, science, and culture in 2027. Copy URLs directly into your reader.`;
 
 const CRUMBS = [
   { name: 'Home', url: '/' },
@@ -70,7 +70,7 @@ export default function DirectoryPage() {
       <section className="page-hero">
         <h1>The RSS Publication Directory (2027)</h1>
         <p className="page-lede">
-          Verified, official RSS and Atom feed endpoints for 50 of the world&apos;s leading technology,
+          Verified, official RSS and Atom feed endpoints for {PUBLICATIONS.length} of the world&apos;s leading technology,
           financial, science, and culture publications. Tested and resolving in November 2026.
         </p>
       </section>

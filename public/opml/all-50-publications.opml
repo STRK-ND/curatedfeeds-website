@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>Curated Feeds - 50 Best Global Publications (2027)</title>
+    <title>Curated Feeds - 55 Best Global Publications (2027)</title>
     <dateCreated>Sun, 22 Nov 2026 00:00:00 GMT</dateCreated>
     <docs>http://opml.org/spec2.opml</docs>
   </head>
@@ -33,10 +33,10 @@
       <outline type="rss" text="BBC News" title="BBC News" xmlUrl="https://feeds.bbci.co.uk/news/rss.xml" htmlUrl="https://bbc.com" description="BBC News delivers impartial international news reporting without advertising bias or sensationalism." />
       <outline type="rss" text="BBC News - World" title="BBC News - World" xmlUrl="https://feeds.bbci.co.uk/news/world/rss.xml" htmlUrl="https://bbc.com" />
       <outline type="rss" text="BBC News - Technology" title="BBC News - Technology" xmlUrl="https://feeds.bbci.co.uk/news/technology/rss.xml" htmlUrl="https://bbc.com" />
-      <outline type="rss" text="Associated Press" title="Associated Press" xmlUrl="https://apnews.com/feed" htmlUrl="https://apnews.com" description="The Associated Press produces essential investigative wire news used by thousands of global publications." />
+      <outline type="rss" text="Associated Press" title="Associated Press" xmlUrl="https://news.google.com/rss/search?q=site:apnews.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://apnews.com" description="The Associated Press produces essential investigative wire news used by thousands of global publications." />
     </outline>
     <outline text="World &amp; Markets" title="World &amp; Markets">
-      <outline type="rss" text="Reuters" title="Reuters" xmlUrl="https://www.reutersagency.com/feed/?best-topics=business-finance&amp;post_type=best" htmlUrl="https://reuters.com" description="Reuters is the trusted backbone of global financial journalism and factual wire news." />
+      <outline type="rss" text="Reuters" title="Reuters" xmlUrl="https://news.google.com/rss/search?q=site:reuters.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://reuters.com" description="Reuters is the trusted backbone of global financial journalism and factual wire news." />
     </outline>
     <outline text="World &amp; Opinion" title="World &amp; Opinion">
       <outline type="rss" text="The Guardian" title="The Guardian" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://theguardian.com" description="The Guardian provides open, reader-funded journalism with extensive international and climate coverage." />
@@ -48,6 +48,7 @@
       <outline type="rss" text="The New York Times - World" title="The New York Times - World" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://nytimes.com" />
       <outline type="rss" text="The New York Times - Technology" title="The New York Times - Technology" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml" htmlUrl="https://nytimes.com" />
       <outline type="rss" text="The New York Times - Business" title="The New York Times - Business" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Business.xml" htmlUrl="https://nytimes.com" />
+      <outline type="rss" text="NPR" title="NPR" xmlUrl="https://feeds.npr.org/1001/rss.xml" htmlUrl="https://npr.org" description="NPR syndicates its national news desk and every topic show as RSS — one of the friendliest publishers for feed readers." />
     </outline>
     <outline text="Business &amp; Finance" title="Business &amp; Finance">
       <outline type="rss" text="The Wall Street Journal" title="The Wall Street Journal" xmlUrl="https://feeds.a.dj.com/rss/RSSWorldNews.xml" htmlUrl="https://wsj.com" description="WSJ delivers market-moving financial analysis, economic indicator data, and corporate reporting." />
@@ -84,7 +85,7 @@
       <outline type="rss" text="MIT Technology Review" title="MIT Technology Review" xmlUrl="https://www.technologyreview.com/feed/" htmlUrl="https://technologyreview.com" description="Rigorous engineering reporting from a newsroom affiliated with MIT." />
     </outline>
     <outline text="Nature &amp; Science" title="Nature &amp; Science">
-      <outline type="rss" text="National Geographic" title="National Geographic" xmlUrl="https://www.nationalgeographic.com/pages/topic/latest-stories/rss" htmlUrl="https://nationalgeographic.com" description="National Geographic chronicles natural history, human cultures, and conservation." />
+      <outline type="rss" text="National Geographic" title="National Geographic" xmlUrl="https://news.google.com/rss/search?q=site:nationalgeographic.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://nationalgeographic.com" description="National Geographic chronicles natural history, human cultures, and conservation." />
     </outline>
     <outline text="Space &amp; Astronomy" title="Space &amp; Astronomy">
       <outline type="rss" text="NASA" title="NASA" xmlUrl="https://www.nasa.gov/rss/dyn/breaking_news.rss" htmlUrl="https://nasa.gov" description="Official NASA announcements regarding space exploration, solar science, and planetary orbiters." />
@@ -150,6 +151,14 @@
     </outline>
     <outline text="Productivity &amp; Tips" title="Productivity &amp; Tips">
       <outline type="rss" text="Lifehacker" title="Lifehacker" xmlUrl="https://lifehacker.com/rss" htmlUrl="https://lifehacker.com" description="Lifehacker shares clever software tweaks, food hacks, and productivity techniques." />
+    </outline>
+    <outline text="Breaking News" title="Breaking News">
+      <outline type="rss" text="CNN" title="CNN" xmlUrl="https://rss.cnn.com/rss/cnn_topstories.rss" htmlUrl="https://cnn.com" description="CNN syndicates its top stories, world, politics, and business desks as plain RSS — the fastest way to track breaking headlines." />
+      <outline type="rss" text="Fox News" title="Fox News" xmlUrl="https://feeds.foxnews.com/foxnews/latest" htmlUrl="https://foxnews.com" description="Fox News serves its latest headlines and section desks over RSS, readable in any app without notifications." />
+      <outline type="rss" text="ABC News" title="ABC News" xmlUrl="https://abcnews.go.com/abcnews/topstories" htmlUrl="https://abcnews.go.com" description="ABC News publishes its top stories desk as RSS, with additional topic desks on the same path pattern." />
+    </outline>
+    <outline text="Sports" title="Sports">
+      <outline type="rss" text="ESPN" title="ESPN" xmlUrl="https://www.espn.com/espn/rss/news" htmlUrl="https://espn.com" description="ESPN publishes a top-news feed and per-league feeds, so your reader can follow just the sports you care about." />
     </outline>
 
   </body>

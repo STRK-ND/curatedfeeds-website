@@ -3,12 +3,26 @@ import FaqList from '../components/FaqList';
 import CtaBand from '../components/CtaBand';
 import { faqPageLd } from '../lib/seo';
 import { APK_MB, pageMetadata, pageUrl, SITE } from '../lib/site';
+import { PUBLICATIONS } from '../lib/data/publications';
+import { CATEGORIES } from '../lib/data/categories';
 
 const PATH = '/opml/';
 const PAGE_URL = pageUrl(PATH);
 const TITLE = 'Free RSS Feed Bundles & OPML Downloads (2027)';
 const DESCRIPTION =
   'Download curated OPML feed bundles for tech, cybersecurity, AI, developer blogs, and global news in 2027. Import in 1 click into Curated Feeds or any RSS reader.';
+
+/** Counts mirror scripts/generate-opml.mjs, which reads the same data. */
+const PUB_FEED_COUNT = PUBLICATIONS.reduce(
+  (n, p) => n + 1 + (p.sectionFeeds?.length ?? 0),
+  0,
+);
+const TECH_FEED_COUNT = PUBLICATIONS.filter(
+  (p) => p.category === 'Technology' || p.category === 'Business & Markets',
+).length;
+const CAT_FEED_COUNT = (slug: string) =>
+  CATEGORIES.find((c) => c.slug === slug)?.feeds.length ?? 0;
+const STARTER_FEED_COUNT = CATEGORIES.reduce((n, c) => n + c.feeds.length, 0);
 
 const CRUMBS = [
   { name: 'Home', url: '/' },
@@ -33,9 +47,9 @@ export const metadata = pageMetadata({
 
 const BUNDLES = [
   {
-    title: 'Top 50 Global Publications',
+    title: `All ${PUBLICATIONS.length} Global Publications`,
     file: '/opml/all-50-publications.opml',
-    count: '50 Feeds',
+    count: `${PUB_FEED_COUNT} Feeds`,
     category: 'Global News & Tech',
     summary:
       'The definitive collection of the world’s leading publications: The Verge, Reuters, BBC, NYT, Wired, Nature, and Ars Technica.',
@@ -43,7 +57,7 @@ const BUNDLES = [
   {
     title: 'Tech & Startups Bundle',
     file: '/opml/tech-startups.opml',
-    count: '15 Feeds',
+    count: `${TECH_FEED_COUNT} Feeds`,
     category: 'Technology & Startups',
     summary:
       'High-signal tech reporting, venture capital movements, startup launches, and deep technical essays.',
@@ -59,8 +73,7 @@ const BUNDLES = [
   {
     title: 'Cybersecurity & InfoSec Bundle',
     file: '/opml/cybersecurity-2027.opml',
-    count: '5 Feeds',
-    category: 'Cybersecurity',
+    count: `${CAT_FEED_COUNT('cybersecurity')} Feeds`,
     summary:
       'Zero-day disclosures, malware analyses, and threat intelligence feeds from Krebs on Security, Dark Reading, and BleepingComputer.',
   },
@@ -75,23 +88,21 @@ const BUNDLES = [
   {
     title: 'Crypto & Web3 Protocol Bundle',
     file: '/opml/crypto-web3.opml',
-    count: '5 Feeds',
-    category: 'Crypto & Blockchain',
+    count: `${CAT_FEED_COUNT('crypto')} Feeds`,
     summary:
       'Protocol governance, DeFi developments, blockchain analytics, and commentary from CoinDesk, Cointelegraph, and Vitalik Buterin.',
   },
   {
     title: 'Science & Aerospace Research Bundle',
     file: '/opml/science-research.opml',
-    count: '5 Feeds',
-    category: 'Science & Space',
+    count: `${CAT_FEED_COUNT('science')} Feeds`,
     summary:
       'Peer-reviewed discoveries, astrophysics, and space exploration from Nature, Scientific American, Science Magazine, and NASA.',
   },
   {
     title: 'Master Starter Feeds Collection',
     file: '/opml/all-starter-feeds.opml',
-    count: '60+ Feeds',
+    count: `${STARTER_FEED_COUNT} Feeds`,
     category: 'All Categories Combined',
     summary:
       'Comprehensive starter bundle spanning Linux, UX design, indie hacking, climate tech, finance, and productivity.',

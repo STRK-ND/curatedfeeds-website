@@ -138,6 +138,12 @@ export default function FindFeedPage() {
               </article>
             ))}
           </div>
+          <p className="note" style={{ marginTop: '1.5rem' }}>
+            Already have a feed URL? Check it with the free{' '}
+            <Link href="/tools/rss-validator/" className="text-link">RSS validator</Link>, or use
+            the <Link href="/tools/rss-generator/" className="text-link">RSS generator guide</Link>{' '}
+            for sites that publish no feed at all.
+          </p>
         </section>
 
         <section className="page-section" aria-labelledby="faq-title">

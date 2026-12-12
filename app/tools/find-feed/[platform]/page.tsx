@@ -46,7 +46,9 @@ export default async function PlatformGuidePage({
     { name: platform.name, url: `/tools/find-feed/${slug}/` },
   ];
 
-  const adjacentPlatforms = PLATFORMS.filter((p) => p.slug !== slug).slice(0, 6);
+  const selfIndex = PLATFORMS.findIndex((p) => p.slug === slug);
+  const rotated = [...PLATFORMS.slice(selfIndex + 1), ...PLATFORMS.slice(0, selfIndex)];
+  const adjacentPlatforms = rotated.slice(0, 6);
 
   return (
     <PageShell

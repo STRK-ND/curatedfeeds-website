@@ -236,21 +236,21 @@ export const PLATFORMS: PlatformGuide[] = [
   {
     slug: 'threads',
     name: 'Threads',
-    title: 'How to Follow Threads Accounts via RSS in 2027',
-    description: 'Learn how to generate and read RSS feeds for Meta Threads profiles in 2027. Avoid Instagram logins and tracking algorithms.',
-    urlPattern: 'https://www.threads.net/@[username]?rss=true',
+    title: 'Threads RSS Feeds: What Actually Works in 2027',
+    description: 'Threads publishes no RSS feeds — the ?rss=true parameter returns the normal web page, not XML. What works instead: a Google News site feed, with caveats.',
+    urlPattern: 'https://news.google.com/rss/search?q=site:threads.net&hl=en-US&gl=US&ceid=US:en',
     exampleUrl: 'https://www.threads.net/@zuck',
-    exampleFeedUrl: 'https://www.threads.net/@zuck?rss=true',
+    exampleFeedUrl: 'https://news.google.com/rss/search?q=site:threads.net&hl=en-US&gl=US&ceid=US:en',
     keywords: ['threads rss feed 2027', 'instagram threads rss', 'follow threads with rss reader', 'meta threads feed url', 'threads without app'],
-    summary: 'With Threads rolling out Fediverse interoperability, public profiles can be syndicated directly or bridged into RSS feeds without third-party tracking.',
+    summary: 'Threads has no native RSS and no reliable bridge. The one route that works mechanically is a Google News site feed filtered to threads.net — coverage is thinner than the platform itself.',
     howToSteps: [
-      { step: 'Check Fediverse integration', detail: 'Profiles with Fediverse sharing enabled can be tracked via their federated handle.' },
-      { step: 'Use RSS bridge or Feed Finder', detail: 'Paste the Threads profile link into our RSS Feed Finder tool to locate the syndication feed.' },
-      { step: 'Subscribe on Android', detail: 'Read text posts in Curated Feeds without having Meta apps installed.' }
+      { step: 'Skip the ?rss=true trick', detail: 'Threads profiles have no feed endpoint; the ?rss=true parameter returns the regular web page, not XML.' },
+      { step: 'Use a Google News site feed', detail: 'news.google.com/rss/search?q=site:threads.net returns a real RSS feed of indexed Threads content — sparse, but genuine.' },
+      { step: 'Try RSS-Bridge with low expectations', detail: 'Bridges for Threads are frequently broken; check the RSS-Bridge bridge list before relying on one.' }
     ],
     faqs: [
-      { q: 'Is an Instagram account needed to read Threads via RSS?', a: 'No. RSS is unauthenticated and completely private.' },
-      { q: 'Does Curated Feeds block Meta telemetry?', a: 'Yes. Curated Feeds operates strictly locally on your device with zero advertising trackers.' }
+      { q: 'Does Threads have native RSS feeds?', a: 'No. Meta never shipped feed endpoints for Threads, and the ?rss=true parameter is a myth — it renders the regular page.' },
+      { q: 'Why is my Threads feed empty?', a: 'Google News only indexes what it crawls, and Threads coverage is thinner than the platform itself. Bridges are the alternative, when one works.' }
     ]
   },
   {
@@ -311,6 +311,206 @@ export const PLATFORMS: PlatformGuide[] = [
     faqs: [
       { q: 'Do custom domain Blogger sites use the same feed path?', a: 'Yes. If a Blogger site uses customdomain.com, the feed is at https://customdomain.com/feeds/posts/default.' },
       { q: 'Are full articles included in Blogger feeds?', a: 'By default, Blogger delivers complete post bodies and full-resolution images.' }
+    ]
+  },
+  {
+    slug: 'twitter',
+    name: 'X (Twitter)',
+    title: 'How to Get an X (Twitter) RSS Feed in 2027',
+    description: 'X removed its native RSS feeds, but profiles, lists, and searches still work over RSS in 2027. Follow accounts without ads, logins, or the algorithm.',
+    urlPattern: 'https://[nitter-instance]/[handle]/rss',
+    exampleUrl: 'https://x.com/curatedfeeds',
+    exampleFeedUrl: 'https://[nitter-instance]/[handle]/rss',
+    keywords: ['twitter rss feed 2027', 'twitter rss', 'x twitter rss feed', 'twitter to rss', 'follow twitter via rss'],
+    summary: 'X (Twitter) no longer publishes official feeds, but Nitter instances and RSS bridges expose profiles, lists, and search timelines as plain RSS.',
+    howToSteps: [
+      { step: 'Pick a working Nitter instance', detail: 'Public instances come and go — pick a live one from the Nitter wiki instances list rather than reusing an old URL.' },
+      { step: 'Append /rss to any path', detail: 'Profiles use /[handle]/rss, lists use /[user]/lists/[name]/rss, and searches use /search/[query]/rss.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the URL like any other feed. If an instance goes down, swap the host and keep the same path.' }
+    ],
+    faqs: [
+      { q: 'Does X (Twitter) still offer official RSS feeds in 2027?', a: 'No. X retired its native RSS endpoint, so timelines are read through Nitter instances or RSS bridges instead.' },
+      { q: 'Can I follow a Twitter list or search via RSS?', a: 'Yes. Append /rss to any list or search path on a Nitter instance and subscribe to the result in your reader.' }
+    ]
+  },
+  {
+    slug: 'spotify',
+    name: 'Spotify',
+    title: 'Spotify RSS Feeds: Find the Podcast Feed Behind Any Show in 2027',
+    description: 'Every Spotify podcast show still publishes an original RSS feed from its host. Find the feed URL in 2027 and subscribe in any reader without an account.',
+    urlPattern: "https://[host]/feed/podcast or https://feeds.megaphone.fm/[show-id]",
+    exampleUrl: 'https://open.spotify.com/genre/podcasts',
+    exampleFeedUrl: 'https://lexfridman.com/feed/podcast/',
+    keywords: ['spotify rss feed 2027', 'spotify rss', 'spotify podcast rss url', 'spotify to rss', 'find spotify podcast feed'],
+    summary: "Spotify streams shows but does not re-publish feeds; the original RSS from the show's host (Megaphone, Buzzsprout, Libsyn, or self-hosted) works in any reader.",
+    howToSteps: [
+      { step: 'Look the show up on Podcast Index', detail: 'Search the show name on podcastindex.org — the listing shows the original RSS feed URL the publisher registered.' },
+      { step: "Check the publisher's own site", detail: 'Most shows link their feed at /feed/podcast, /rss, or an /rss.xml path straight from their homepage.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the original feed URL. New episodes appear without opening Spotify or creating an account.' }
+    ],
+    faqs: [
+      { q: 'Does Spotify publish RSS feeds for shows?', a: 'No. Spotify streams shows, but the subscription feed is the one each publisher hosts externally — Spotify is just one place it plays.' },
+      { q: 'Why does a Spotify-exclusive show have no RSS feed?', a: 'Spotify exclusives are licensed, not syndicated, so no public feed exists unless the publisher publishes one elsewhere.' }
+    ]
+  },
+  {
+    slug: 'instagram',
+    name: 'Instagram',
+    title: 'How to Get an Instagram RSS Feed in 2027',
+    description: 'Instagram has no native RSS, but public profiles and hashtags still convert to feeds via RSS-Bridge in 2027. Follow accounts without logging in.',
+    urlPattern: 'https://[rss-bridge]/?action=display&bridge=InstagramBridge&u=[username]',
+    exampleUrl: 'https://www.instagram.com/nasa/',
+    exampleFeedUrl: 'https://rss-bridge.org/bridge01/',
+    keywords: ['instagram rss feed 2027', 'rss instagram feed', 'rss for instagram', 'instagram to rss', 'follow instagram via rss'],
+    summary: 'Instagram publishes no feeds of its own; RSS-Bridge turns public profiles and hashtags into RSS you can subscribe to like any other feed.',
+    howToSteps: [
+      { step: 'Open an RSS-Bridge instance', detail: 'Use the official demo at rss-bridge.org or self-host the open-source project for reliability.' },
+      { step: 'Pick the InstagramBridge', detail: 'Enter the profile or hashtag name, choose Mrss format, and generate the feed URL.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the generated URL. If a bridge slows down, generate the same feed from another instance.' }
+    ],
+    faqs: [
+      { q: 'Does Instagram have a native RSS feed?', a: 'No. Instagram removed feed support years ago, so RSS-Bridge is the standard workaround for public profiles and hashtags.' },
+      { q: 'Do private Instagram accounts work over RSS?', a: 'No. Bridges only read public pages, which is also what keeps them legal.' }
+    ]
+  },
+  {
+    slug: 'facebook',
+    name: 'Facebook',
+    title: 'Facebook Page RSS Feeds: Follow Public Pages in 2027',
+    description: 'Facebook removed native page feeds, but RSS-Bridge still converts public pages and groups into RSS in 2027. Follow pages without an account.',
+    urlPattern: 'https://[rss-bridge]/?action=display&bridge=FacebookBridge&u=[page]',
+    exampleUrl: 'https://www.facebook.com/NASA/',
+    exampleFeedUrl: 'https://rss-bridge.org/bridge01/',
+    keywords: ['facebook rss feed 2027', 'facebook page rss feed', 'facebook to rss', 'rss feed for facebook page', 'follow facebook via rss'],
+    summary: 'Facebook pages publish no feeds; RSS-Bridge reads public pages and groups and serves them as standard RSS.',
+    howToSteps: [
+      { step: 'Open an RSS-Bridge instance', detail: 'The official demo at rss-bridge.org works; self-hosting is recommended for daily reading.' },
+      { step: 'Pick the FacebookBridge', detail: 'Choose the Page context, enter the page name, and generate the Mrss feed URL.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the URL and new public posts arrive in your reader without notifications or logins.' }
+    ],
+    faqs: [
+      { q: 'Does Facebook still offer RSS feeds for pages?', a: 'No. Facebook retired page feeds in 2018; RSS-Bridge is the standard replacement for public pages.' },
+      { q: 'Can I follow Facebook groups via RSS?', a: 'Yes, public groups are supported through the FacebookBridge group context.' }
+    ]
+  },
+  {
+    slug: 'discord',
+    name: 'Discord',
+    title: 'Discord RSS Feeds: Pipe Any Feed into a Channel in 2027',
+    description: 'Discord publishes no feeds of its own — instead, feed bots post any RSS or Atom URL straight into your channels in 2027. Set one up in two minutes.',
+    urlPattern: '/rss add [feed-url] (via a feed bot in any channel)',
+    exampleUrl: 'https://monitorss.xyz/',
+    exampleFeedUrl: 'https://www.theverge.com/rss/index.xml',
+    keywords: ['discord rss feed 2027', 'rss feed to discord', 'discord rss bot', 'rss discord', 'add rss to discord'],
+    summary: 'Discord is where feeds get read together: bots like MonitoRSS post new RSS entries into a channel of your choice the moment they publish.',
+    howToSteps: [
+      { step: 'Invite a feed bot', detail: 'Add MonitoRSS (monitorss.xyz) or a similar feed bot to your server with post permissions in the target channel.' },
+      { step: 'Add the feed', detail: 'Run /rss add and paste the feed URL — for example the Verge or Reuters feeds from our directory.' },
+      { step: 'Set the channel and filters', detail: 'Point the feed at a channel, add keyword filters, and only matching entries get posted.' }
+    ],
+    faqs: [
+      { q: 'Does Discord have an RSS feed I can subscribe to?', a: 'No. Discord is a destination, not a source — bots post RSS entries from outside feeds into your channels.' },
+      { q: 'Can I filter which entries a bot posts?', a: 'Yes. MonitoRSS and similar bots support keyword filters, role pings, and per-feed channels.' }
+    ]
+  },
+  {
+    slug: 'linkedin',
+    name: 'LinkedIn',
+    title: 'LinkedIn RSS Feeds: Follow Public Company Pages in 2027',
+    description: 'LinkedIn has no native RSS, but public company pages still convert via RSS-Bridge in 2027. Follow pages without logging in.',
+    urlPattern: 'https://[rss-bridge]/?action=display&bridge=LinkedInBridge&u=[company]',
+    exampleUrl: 'https://www.linkedin.com/company/nasa/',
+    exampleFeedUrl: 'https://rss-bridge.org/bridge01/',
+    keywords: ['linkedin rss feed 2027', 'rss feed for linkedin', 'linkedin to rss', 'linkedin company rss', 'follow linkedin via rss'],
+    summary: 'LinkedIn ships no feeds; RSS-Bridge reads public company pages and serves them as standard RSS you can subscribe to.',
+    howToSteps: [
+      { step: 'Open an RSS-Bridge instance', detail: 'Use rss-bridge.org or a self-hosted instance; LinkedIn bridges are the least stable of the set.' },
+      { step: 'Pick the LinkedInBridge', detail: 'Enter the company slug from the page URL and generate the feed URL in Mrss format.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the URL. When a bridge breaks, regenerate from a fresh instance or find the company\'s own blog feed in our directory.' }
+    ],
+    faqs: [
+      { q: 'Does LinkedIn have native RSS feeds?', a: 'No. LinkedIn removed feed support long ago; bridges are the workaround for public company pages.' },
+      { q: 'Why does my LinkedIn feed stop updating?', a: "LinkedIn rate-limits scrapers, so regenerate the feed from another bridge instance or fall back to the company's own blog feed." }
+    ]
+  },
+  {
+    slug: 'pinterest',
+    name: 'Pinterest',
+    title: 'Pinterest RSS Feeds: The Native feed.rss URL in 2027',
+    description: 'Pinterest still publishes a native RSS feed for every public profile in 2027. Append /feed.rss to any profile URL and subscribe in seconds.',
+    urlPattern: 'https://www.pinterest.com/[username]/feed.rss',
+    exampleUrl: 'https://www.pinterest.com/nasa/',
+    exampleFeedUrl: 'https://www.pinterest.com/nasa/feed.rss',
+    keywords: ['pinterest rss feed 2027', 'pinterest rss', 'rss feed pinterest', 'pinterest to rss', 'follow pinterest via rss'],
+    summary: 'Pinterest quietly keeps a native feed endpoint: every public profile serves an RSS file of its latest pins at /feed.rss.',
+    howToSteps: [
+      { step: 'Copy the profile URL', detail: 'Visit the public profile and copy the canonical pinterest.com/[username] address.' },
+      { step: 'Append /feed.rss', detail: 'The full feed URL is https://www.pinterest.com/[username]/feed.rss — no third-party tools needed.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the URL and new pins appear as image-first cards in your reader.' }
+    ],
+    faqs: [
+      { q: 'Does Pinterest have native RSS feeds?', a: 'Yes. Every public profile serves an RSS file at /feed.rss — one of the few big platforms that still does.' },
+      { q: 'Can I follow a specific board via RSS?', a: 'No. The native endpoint covers profile pins only; boards are not exposed as separate feeds.' }
+    ]
+  },
+  {
+    slug: 'telegram',
+    name: 'Telegram',
+    title: 'Telegram RSS Feeds: Follow Any Public Channel in 2027',
+    description: 'Telegram has no built-in RSS, but public channels convert through RSSHub or in-app feed bots in 2027. Follow channels without opening the app.',
+    urlPattern: 'https://rsshub.app/telegram/channel/[channel-name]',
+    exampleUrl: 'https://t.me/durov',
+    exampleFeedUrl: 'https://rsshub.app/telegram/channel/durov',
+    keywords: ['telegram rss feed 2027', 'telegram rss', 'telegram to rss', 'telegram channel rss', 'follow telegram via rss'],
+    summary: 'Public Telegram channels render on the web at t.me/s/[channel], and RSSHub turns that page into standard RSS.',
+    howToSteps: [
+      { step: 'Find the channel handle', detail: 'The handle is the part after t.me/ — public channels also render at t.me/s/[handle].' },
+      { step: 'Use the RSSHub route', detail: 'https://rsshub.app/telegram/channel/[handle] returns the channel as RSS; self-host RSSHub for reliability.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the URL, or use an in-app feed bot if you prefer reading inside Telegram.' }
+    ],
+    faqs: [
+      { q: 'Does Telegram have native RSS feeds?', a: 'No, but public channels render as web pages at t.me/s/[channel], which RSSHub converts to RSS.' },
+      { q: 'Can I get Telegram feeds without third-party services?', a: 'Not directly. RSSHub or an in-app feed bot are the two standard routes.' }
+    ]
+  },
+  {
+    slug: 'outlook',
+    name: 'Outlook',
+    title: 'Outlook RSS: Add Any Feed to Outlook 365 in 2027',
+    description: 'Classic Outlook still subscribes to RSS feeds natively in 2027. Add any feed in under a minute and read posts right in your inbox.',
+    urlPattern: 'https://[site]/feed (added via File > Account Settings > RSS Feeds)',
+    exampleUrl: 'https://www.theverge.com',
+    exampleFeedUrl: 'https://www.theverge.com/rss/index.xml',
+    keywords: ['outlook rss feed 2027', 'outlook rss', 'add rss to outlook', 'rss feed outlook 365', 'outlook 365 rss feed'],
+    summary: 'Outlook remains one of the few mail clients with a built-in RSS reader: feeds land as folder items, read online or off.',
+    howToSteps: [
+      { step: 'Open Account Settings', detail: 'In classic Outlook: File > Account Settings > Account Settings > RSS Feeds tab.' },
+      { step: 'Paste the feed URL', detail: 'Click New, paste the feed address, and optionally assign a custom delivery folder.' },
+      { step: 'Read in your inbox', detail: 'New posts arrive as unread items in the feed folder; Outlook can download the full content as HTML attachments.' }
+    ],
+    faqs: [
+      { q: 'Does the new Outlook support RSS?', a: 'No — the new Outlook dropped it. Classic Outlook (Microsoft 365 desktop) still subscribes under File > Account Settings > RSS Feeds.' },
+      { q: 'Can Outlook download full post content?', a: 'Yes. In the feed settings, tick the option to download the item as an .html attachment.' }
+    ]
+  },
+  {
+    slug: 'google-news',
+    name: 'Google News',
+    title: 'Google News RSS Feeds: Search, Topic & Edition URLs in 2027',
+    description: 'Google News still serves native RSS in 2027: turn any search, topic, or regional edition into a feed. Get the URL patterns and subscribe without the app.',
+    urlPattern: 'https://news.google.com/rss/search?q=[query]&hl=en-US&gl=US&ceid=US:en',
+    exampleUrl: 'https://news.google.com/home',
+    exampleFeedUrl: 'https://news.google.com/rss/search?q=space+exploration&hl=en-US&gl=US&ceid=US:en',
+    keywords: ['google news rss feed 2027', 'google news rss', 'google news rss feed url', 'google news xml feed', 'google news rss search'],
+    summary: 'Google News quietly keeps one of the best native RSS endpoints: any search, topic, or geographic edition becomes a feed you can subscribe to.',
+    howToSteps: [
+      { step: 'Build the search feed', detail: 'Run your search on news.google.com, then swap the path for /rss/search?q=[query] and append &hl, &gl, and &ceid parameters for your edition.' },
+      { step: 'Use topic and edition feeds', detail: 'Topic sections like https://news.google.com/rss/headlines/section/topic/WORLD work, as does the plain https://news.google.com/rss top-stories feed.' },
+      { step: 'Subscribe in Curated Feeds', detail: 'Paste the URL. Headlines link to the publishers, and the feed refreshes as the results update.' }
+    ],
+    faqs: [
+      { q: 'Does Google News still have RSS feeds in 2027?', a: 'Yes. news.google.com/rss serves the top stories, and /rss/search and /rss/headlines/section/topic/[id] turn any query or topic into a feed.' },
+      { q: 'Why do Google News feed links look strange?', a: 'They are Google redirect URLs that resolve to the publisher. Readers follow them fine, but entries point at news.google.com first.' }
     ]
   }
 ];
