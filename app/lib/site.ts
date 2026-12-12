@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
  * shares. Pages supply words; this module supplies the rest.
  */
 const BASE_URL = 'https://curatedfeeds.web.app';
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.3.0';
 
 export const SITE = {
   name: 'Curated Feeds',
@@ -25,7 +25,7 @@ export const SITE = {
     package: 'com.curatedfeeds.app',
     version: APP_VERSION,
     apk: `https://apk-download.raj15400881.workers.dev/curated-feeds-v${APP_VERSION}.apk`,
-    apkBytes: 70089941,
+    apkBytes: 69082587,
     uptodown: 'https://curated-feeds.en.uptodown.com/android',
     operatingSystem: 'ANDROID',
   },

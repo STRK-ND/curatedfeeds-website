@@ -73,9 +73,12 @@ export default function ChangelogPage() {
               <span className="release-date">Current release</span>
             </div>
             <p>
-              The build this site distributes today. The feed is the centre of the app: cards from every
-              source you follow, with unread counts and category filters so you can start with what
-              matters and close the rest without a second thought.
+              The build this site distributes today. Version 1.3.0 is a speed and power release: cold
+              launch no longer re-decodes your whole library, the grain texture renders once instead of
+              redrawing thousands of circles per frame, background sync waits for non-battery-saver
+              conditions, and the feed worker isolates malformed items so one bad entry cannot stall a
+              source. The feed stays the centre of the app: cards from every source you follow, unread
+              counts, and category filters.
             </p>
             <ul>
               <li>Home feed with unread counts and category filters across all your sources.</li>
@@ -89,6 +92,14 @@ export default function ChangelogPage() {
                 on the subway, and in low-signal areas.
               </li>
               <li>Category organisation for Tech, Design, News, and AI, for focused browsing.</li>
+              <li>
+                1.3.0 performance pass: single-decode local reads, cached grain texture, data-saver
+                image caps on list rows and the reader hero, battery-aware background sync.
+              </li>
+              <li>
+                1.3.0 hardening: per-item parse isolation in the feed worker, cache directives on
+                public reads only, custom-source URL validation, bounded push subscription rows.
+              </li>
             </ul>
             <a
               href={SITE.app.uptodown}
