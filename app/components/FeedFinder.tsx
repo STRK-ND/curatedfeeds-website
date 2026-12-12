@@ -37,7 +37,7 @@ function normalizeOrigin(input: string): string | null {
 export async function fetchViaProxy(url: string): Promise<string | null> {
   // The self-hosted feed-proxy worker (feed-proxy-worker/) is the primary
   // route once deployed; the public proxies below are dead last resorts.
-  const FEED_PROXY_WORKER = '';
+  const FEED_PROXY_WORKER = 'https://feed-proxy.raj15400881.workers.dev';
   const proxies = [
     ...(FEED_PROXY_WORKER
       ? [(u: string) => `${FEED_PROXY_WORKER}?url=${encodeURIComponent(u)}`]
