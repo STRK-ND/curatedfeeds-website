@@ -246,7 +246,7 @@ export const POST_CONTENT: Record<string, PostContent> = {
 <li><strong>Maximum offline on a train or a plane:</strong> Curated Feeds, Feeder, or FeedFlow.</li>
 </ul>
 <h2>1. Curated Feeds: the no-account default</h2>
-<p>Curated Feeds is the app this site ships: free forever, no account, and everything stored on the device. You swipe through articles as cards, group sources into categories, and the full article cache works offline. There are no ads and no tracking, and version ${SITE.app.version} installs directly from this site as an APK of about ${APK_MB} MB for Android 8.0 and up, or from Uptodown, because it is deliberately not on the Play Store.</p>
+<p>Curated Feeds is the app this site ships: a free, privacy-first RSS aggregator with curated sources built in, no account, and everything stored on the device. The queue is ready to read on first launch; you swipe through articles as cards, group sources into categories, and the full article cache works offline. There are no ads and no tracking, and version ${SITE.app.version} installs directly from this site as an APK of about ${APK_MB} MB for Android 8.0 and up, or from Uptodown, because it is deliberately not on the Play Store.</p>
 <p>The honest trade-offs: it is Android-only, there is no multi-device sync, no desktop or web reader, and no full-text search across your whole archive, because all of those require a server. If your reading stays on one phone, none of that costs you anything. See <a href="/why/">the full comparison</a> and the head-to-head pages against <a href="/why/feedly/">Feedly</a> and <a href="/why/inoreader/">Inoreader</a>.</p>
 <h2>2. Feedly: the sync-everywhere standard</h2>
 <p>Feedly is the most widely used reader on this list: boards and collections, clean cross-platform sync across Android, iOS, and web, and paid tiers that add an AI layer, AI feeds, and the RSS Builder. The free plan is genuinely usable for a few dozen feeds but is limited by design, and the paid tiers lift those limits (see Feedly's <a href="https://feedly.com/i/pro" target="_blank" rel="noopener noreferrer">plans and pricing page</a> and their <a href="https://docs.feedly.com/article/140-what-is-the-difference-between-feedly-free-pro-pro-and-enterprise-plans" target="_blank" rel="noopener noreferrer">plan documentation</a>). You need an account, and your reading history lives on Feedly's servers.</p>
@@ -282,7 +282,7 @@ ${qaHtml(BEST_READERS_QA)}
     body: `
 <p><em>Ten Android RSS readers tested in 2027, evaluated for privacy, speed, offline reading, and how much of your attention they actually protect.</em></p>
 <p>The Android RSS reader landscape in 2027 is split between two philosophies. On one side are account-based services that sync, summarize, and sometimes monetize your reading through subscriptions or data. On the other are local-first readers that keep your feed list on your device and get out of the way. Neither approach is wrong for everyone, but the trade-offs matter more than most "best of" lists admit.</p>
-<p>This guide compares ten Android RSS readers on the criteria that actually affect daily use: account requirements, privacy model, offline behavior, platform support, and what you pay for. If you want the short answer: pick <strong>Curated Feeds</strong> for a free, private, accountless Android reader; pick <strong>Feedly</strong> or <strong>Inoreader</strong> if you need cloud sync and heavy automation; pick <strong>Read You</strong> or <strong>Capy Reader</strong> if you want an open-source client.</p>
+<p>This guide compares ten Android RSS readers on the criteria that actually affect daily use: account requirements, privacy model, offline behavior, platform support, and what you pay for. If you want the short answer: pick <strong>Curated Feeds</strong> for a free, private, accountless Android aggregator with curated sources built in; pick <strong>Feedly</strong> or <strong>Inoreader</strong> if you need cloud sync and heavy automation; pick <strong>Read You</strong> or <strong>Capy Reader</strong> if you want an open-source client.</p>
 
 <h2>How we evaluated these readers</h2>
 <p>We looked at each app as a daily reading tool, not a feature checklist. The questions that mattered:</p>
@@ -316,7 +316,7 @@ ${qaHtml(BEST_READERS_QA)}
 </div>
 
 <h2>1. Curated Feeds — Best for privacy-first Android reading</h2>
-<p>Curated Feeds is built around a simple constraint: your reading list belongs on your device. There is no account to create, no cloud profile to maintain, and no algorithm deciding what you should see next. You add feeds, read articles, and close the app.</p>
+<p>Curated Feeds is built around a simple constraint: your reading list belongs on your device. There is no account to create, no cloud profile to maintain, and no algorithm deciding what you should see next. Curated sources are already in the queue when you first open it, and you add your own feeds on top; read articles, and close the app.</p>
 <p>It handles the feed types people actually use in 2027: standard RSS/Atom sites, YouTube channels, Reddit communities, podcasts, and newsletters. The app stays lightweight (around ~6.5 MB) and works well offline, which makes it a good fit for commuters and anyone tired of heavy, ad-supported readers.</p>
 <p><strong>Best for:</strong> Android users who want a fast, free, accountless reader with no tracking.</p>
 <p><strong>Trade-off:</strong> Android-only, no cloud sync between devices.</p>
@@ -544,7 +544,7 @@ ${qaHtml(BEST_READERS_QA)}
 <h2>How to Start Your RSS Diet in 2027</h2>
 <p>Getting started takes less than five minutes:</p>
 <ol>
-<li>Download a privacy-first reader like Curated Feeds on Android.</li>
+<li>Download a privacy-first RSS aggregator like Curated Feeds on Android.</li>
 <li>Import a pre-built starter collection from our <a href="/opml/">Curated OPML Directory</a> or browse our list of the <a href="/directory/">${PUBLICATIONS.length} Best Publication Feeds</a>.</li>
 <li>Set a firm reading block: triage your queue for five minutes in the morning, read your saved queue offline during commutes, and close the app when you are done.</li>
 </ol>

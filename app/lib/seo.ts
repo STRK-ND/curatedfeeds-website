@@ -67,7 +67,7 @@ export function softwareApplicationLd() {
     description: SITE.description,
     url: SITE.url,
     applicationCategory: 'NewsApplication',
-    applicationSubCategory: 'RSS Reader',
+    applicationSubCategory: 'RSS Aggregator',
     operatingSystem: 'Android 8.0+',
     downloadUrl: SITE.app.apk,
     softwareVersion: SITE.app.version,

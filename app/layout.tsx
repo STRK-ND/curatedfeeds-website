@@ -11,11 +11,16 @@ import GsapMotion from './components/GsapMotion';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `Free RSS Reader for Android — No Ads, No Account | ${SITE.name}`,
+    default: `Free RSS Aggregator for Android — No Ads, No Account | ${SITE.name}`,
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   keywords: [
+    'RSS aggregator',
+    'RSS aggregator android',
+    'pre-curated RSS aggregator',
+    'RSS feed aggregator app',
+    'content aggregator app android',
     'RSS reader',
     'RSS reader android',
     'best RSS reader 2027',
@@ -87,14 +92,14 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     url: SITE.url,
     siteName: SITE.name,
-    title: `${SITE.name}, Beautiful, Privacy-First RSS Reader for Android`,
+    title: `${SITE.name}, Privacy-First RSS Aggregator for Android`,
     description: SITE.description,
     images: [
       {
         url: `${SITE.url}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: 'Curated Feeds, privacy-first RSS reader for Android',
+        alt: 'Curated Feeds, privacy-first RSS aggregator for Android',
         type: 'image/png',
       },
     ],
@@ -104,7 +109,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${SITE.name}, Beautiful, Privacy-First RSS Reader`,
+    title: `${SITE.name}, Privacy-First RSS Aggregator`,
     description: SITE.description,
     images: [`${SITE.url}/og-image.png`],
   },

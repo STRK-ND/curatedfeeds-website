@@ -13,7 +13,7 @@ export const metadata = pageMetadata({
   path: '/press/',
   title: 'Press Kit, Facts, Boilerplate, and Brand Assets',
   description:
-    'Facts, boilerplate, and downloadable brand assets for coverage of Curated Feeds, the free privacy-first RSS reader for Android. No embargo, no PR agency.',
+    'Facts, boilerplate, and downloadable brand assets for coverage of Curated Feeds, the free privacy-first RSS aggregator for Android. No embargo, no PR agency.',
   keywords: [
     'Curated Feeds press kit',
     'Curated Feeds media kit',
@@ -23,7 +23,7 @@ export const metadata = pageMetadata({
   ],
   socialTitle: 'Curated Feeds Press Kit',
   socialDescription:
-    'Facts, boilerplate, and downloadable brand assets for covering the free, privacy-first RSS reader for Android.',
+    'Facts, boilerplate, and downloadable brand assets for covering the free, privacy-first RSS aggregator for Android.',
 });
 
 /** Every file is a real asset in public/, verified present before it was listed. */
@@ -92,7 +92,8 @@ export default function PressPage() {
         <section className="page-section" aria-labelledby="about-title">
           <h2 id="about-title">About Curated Feeds</h2>
           <p>
-            Curated Feeds is a free, privacy-first RSS reader for Android, built by Rajat Kashyap. It
+            Curated Feeds is a free, privacy-first RSS aggregator for Android, built by Rajat
+            Kashyap, with curated sources built in: open it and start reading, no setup. It
             replaces the endless scroll with a deck of cards: read an article, swipe right to save
             it or left to mark it done, and the feed stays short and intentional. Sources are
             organized into categories, articles cache on first read so they remain available

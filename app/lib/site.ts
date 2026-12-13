@@ -13,7 +13,7 @@ export const SITE = {
   shortName: 'Curated Feeds',
   // 141 chars, the sweet spot for a SERP snippet (70-160).
   description:
-    'Free, privacy-first RSS reader for Android with no account: swipe through cards, read offline, install the APK directly. No ads, no tracking.',
+    'Free RSS aggregator for Android with curated sources built in: swipe through cards, read offline, no account. Direct APK, no ads, no tracking.',
   url: BASE_URL,
   locale: 'en_US',
   lang: 'en',

@@ -18,7 +18,7 @@ import PageShell from './components/PageShell';
 const faqs = [
   {
     q: 'What is Curated Feeds?',
-    a: 'A free, privacy-first RSS reader for Android. Swipe right to save an article, left to mark it done. Reads offline, no account, no ads, no tracking.',
+    a: 'A free, privacy-first RSS aggregator for Android with curated sources built in: open it and start reading, no setup. Swipe right to save an article, left to mark it done. Reads offline, no account, no ads, no tracking.',
   },
   {
     q: 'Is it really free?',
@@ -144,15 +144,15 @@ export default function Home() {
 
           <div className="container hero__inner" data-anim>
             <p className="eyebrow" data-anim-child>
-              A free RSS reader for Android
+              A free RSS aggregator for Android
             </p>
             <h1 id="hero-title" data-anim-child>
               Put your <em>reading</em> away.
             </h1>
             <div className="hero__row" data-anim-child>
               <p className="hero__sub">
-                A free, privacy-first RSS reader for Android: swipe right to keep a story, left to
-                let it go. One card at a time, so the queue never becomes a chore.
+                A free, privacy-first RSS aggregator for Android with curated sources built in:
+                discover more, search less. Swipe right to keep a story, left to let it go.
               </p>
               <div className="hero__actions">
                 <TrackedDownloadLink

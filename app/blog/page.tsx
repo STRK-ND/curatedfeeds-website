@@ -14,7 +14,7 @@ export const metadata = pageMetadata({
   path: '/blog/',
   title: 'Blog, RSS Tips & Reading Guides',
   description:
-    'Practical guides on RSS readers, attention hygiene, and intentional reading, from the team behind the privacy-first RSS reader for Android.',
+    'Practical guides on RSS readers, attention hygiene, and intentional reading, from the team behind the privacy-first RSS aggregator for Android.',
   keywords: [
     'RSS blog',
     'RSS reader tips',

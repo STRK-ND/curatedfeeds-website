@@ -11,13 +11,13 @@ export const metadata = pageMetadata({
     'about Curated Feeds',
     'Rajat Kashyap',
     'Curated Feeds mission',
-    'indie developer RSS reader',
+    'indie developer RSS aggregator',
     'privacy first software',
     'intentional reading tools',
   ],
   socialTitle: 'About | Curated Feeds',
   socialDescription:
-    'Learn about the founder, mission, and values behind Curated Feeds RSS reader app.',
+    'Learn about the founder, mission, and values behind Curated Feeds, the RSS aggregator app with sources built in.',
 });
 
 export default function AboutPage() {

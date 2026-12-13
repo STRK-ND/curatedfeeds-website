@@ -9,10 +9,10 @@ export const dynamic = 'force-static';
 const THEME_COLOR = '#0b0a09';
 
 const manifest = {
-  name: `${SITE.name} - RSS Reader`,
+  name: `${SITE.name} - RSS Aggregator`,
   short_name: SITE.shortName,
   description:
-    'Privacy-first RSS reader for Android. Beautiful, distraction-free. Free, no ads, no tracking.',
+    'Privacy-first RSS aggregator for Android with sources built in. Distraction-free. Free, no ads, no tracking.',
   id: '/?source=pwa',
   start_url: '/?source=pwa',
   scope: '/',

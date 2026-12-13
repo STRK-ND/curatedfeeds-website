@@ -23,7 +23,7 @@ export const metadata = pageMetadata({
     'minimalist news app',
     'night reading mode RSS',
     'commuter RSS reader',
-    'privacy-first RSS reader',
+    'privacy-first RSS aggregator',
     'reading habits workflow',
   ],
   socialTitle: 'Curated Feeds Use Cases, Built for How You Read',
